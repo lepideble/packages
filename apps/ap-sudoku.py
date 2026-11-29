@@ -2,6 +2,24 @@ import json, urllib.request
 
 from lib import app, feed
 
+def get_file(release, os, arch):
+    match (os, arch):
+        case ('Linux', 'aarch64'):
+            prefix = 'APSudoku_Linux_arm64'
+        case ('Linux', 'x86_64'):
+            prefix = 'APSudoku_Linux_x64'
+        case ('Windows', 'x86_64'):
+            prefix = 'APSudoku_Win_x64'
+        case _:
+            raise Exception()
+
+    candidates = (
+        f'{prefix}.zip',
+        f'{prefix}_{release['tag_name'].replace('.', '_')}.zip',
+    )
+
+    return next((asset['browser_download_url'] for asset in release['assets'] if asset['name'] in candidates), None)
+
 class APSudoku(app.App):
     name = 'APSudoku'
     summary = 'Sudoku HintGame for Archipelago'
@@ -14,9 +32,9 @@ class APSudoku(app.App):
             'released': release['published_at'][0:10],
             'stability': 'testing' if release['prerelease'] else 'stable',
             'files': {
-                'Linux-aarch64': next((asset['browser_download_url'] for asset in release['assets'] if asset['name'] == 'APSudoku_Linux_arm64.zip'), None),
-                'Linux-x86_64': next((asset['browser_download_url'] for asset in release['assets'] if asset['name'] == 'APSudoku_Linux_x64.zip'), None),
-                'Windows-x86_64': next((asset['browser_download_url'] for asset in release['assets'] if asset['name'] == 'APSudoku_Win_x64.zip'), None),
+                'Linux-aarch64': get_file(release, 'Linux', 'aarch64'),
+                'Linux-x86_64': get_file(release, 'Linux', 'x86_64'),
+                'Windows-x86_64': get_file(release, 'Windows', 'x86_64'),
             },
         } for release in releases]
 
