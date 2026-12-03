@@ -1,60 +1,39 @@
-import json, urllib.request
+import collections
 
-from lib import app, feed
+from lib.model import Archive, Command, Stability
+from lib.provider import github
+from lib.updater import Updater
 
-def get_file(release, os, arch):
-    match (os, arch):
-        case ('Linux', 'aarch64'):
-            prefix = 'APSudoku_Linux_arm64'
-        case ('Linux', 'x86_64'):
-            prefix = 'APSudoku_Linux_x64'
-        case ('Windows', 'x86_64'):
-            prefix = 'APSudoku_Win_x64'
-        case _:
-            raise Exception()
 
-    candidates = (
-        f'{prefix}.zip',
-        f'{prefix}_{release['tag_name'].replace('.', '_')}.zip',
-    )
+archs = (
+    ('Linux', 'aarch64', 'APSudoku_Linux_arm64', 'APSudoku_Linux_x64'),
+    ('Linux', 'x86_64', 'APSudoku_Linux_x64', 'APSudoku_Linux_x64'),
+    ('Windows', 'x86_64', 'APSudoku_Win_x64', 'APSudoku_Win_x64.exe'),
+)
 
-    return next((asset['browser_download_url'] for asset in release['assets'] if asset['name'] in candidates), None)
 
-class APSudoku(app.App):
-    name = 'APSudoku'
-    summary = 'Sudoku HintGame for Archipelago'
+class APSudokuUpdater(Updater):
+    def get_implementations(self) -> collections.abc.Iterable[dict]:
+        for release in reversed(github.get_releases('APSudoku/APSudoku')):
+            for (os, machine, archive_prefix, command_path) in archs:
+                names = (f'{archive_prefix}.zip', f'{archive_prefix}_{release['tag_name'].replace('.', '_')}.zip')
+                asset = next((asset for asset in release['assets'] if asset['name'] in names), None)
 
-    def versions(self):
-        releases = json.loads(urllib.request.urlopen('https://api.github.com/repos/APSudoku/APSudoku/releases').read())
+                if asset is None:
+                    continue
 
-        return [{
-            'version': release['tag_name'],
-            'released': release['published_at'][0:10],
-            'stability': 'testing' if release['prerelease'] else 'stable',
-            'files': {
-                'Linux-aarch64': get_file(release, 'Linux', 'aarch64'),
-                'Linux-x86_64': get_file(release, 'Linux', 'x86_64'),
-                'Windows-x86_64': get_file(release, 'Windows', 'x86_64'),
-            },
-        } for release in releases]
+                yield {
+                    'archive': [Archive(href=asset['browser_download_url'], size=asset['size'])],
+                    'command': [Command(name='run', path=command_path)],
+                    'machine': machine,
+                    'os': os,
+                    'released': release['published_at'][0:10],
+                    'stability': Stability.TESTING if release['prerelease'] else Stability.STABLE,
+                    'version': release['tag_name'],
+                }
 
-    @property
-    def archs(self):
-        yield 'Linux-aarch64'
-        yield 'Linux-x86_64'
-        yield 'Windows-x86_64'
 
-    def commands(self, arch):
-        if arch == 'Linux-x86_64'or arch == 'Linux-aarch64':
-            yield feed.Command(name='run', path='APSudoku_Linux_x64')
-        if arch == 'Windows-x86_64':
-            yield feed.Command(name='run', path='APSudoku_Win_x64.exe')
+if __name__ == '__main__':
+    from lib.util import run
 
-    def archive(self, arch, version):
-        if version['files'][arch] is None:
-            return None
-
-        return version['files'][arch], None
-
-if __name__ == "__main__":
-    APSudoku().update()
+    run(APSudokuUpdater, 'ap-sudoku')

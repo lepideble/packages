@@ -1,203 +1,370 @@
-<?xml version="1.0" ?>
+<?xml version="1.0" encoding="UTF-8"?>
 <interface xmlns="http://zero-install.sourceforge.net/2004/injector/interface" uri="https://lepideble.github.io/packages/ap-sudoku.xml">
     <name>APSudoku</name>
     <summary>Sudoku HintGame for Archipelago</summary>
-    <group>
+    <group arch="Linux-aarch64">
         <command name="run" path="APSudoku_Linux_x64"/>
-        <implementation id="Linux-x86_64-2.0.0.0" released="2024-07-15" stability="stable" version="2.0.0.0" arch="Linux-x86_64">
-            <manifest-digest sha256new="6GUIXGHWEKMZAMHCGJV3PJMZIX6F6BPEYJDRBIGQOA35MDSHKWQQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.0/APSudoku_Linux_x64.zip" size="22867694" type="application/zip"/>
+        <implementation version="2.0.0.1" released="2024-07-16" stability="stable" id="2.0.0.1-Linux-aarch64">
+            <manifest-digest sha256new="KOELYOAGD6BAFFGOMQNACVMW7XZTFG6VEUGKQZJMR5RK724EGFXA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.1/APSudoku_Linux_arm64.zip" size="22000166"/>
         </implementation>
-        <implementation id="Linux-x86_64-2.0.0.1" released="2024-07-16" stability="stable" version="2.0.0.1" arch="Linux-x86_64">
-            <manifest-digest sha256new="3SRJUAFLCCK3PV6QWRQU7NU3POKQ3TYC5FYG7J5XMHKGRJU4SBAA"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.1/APSudoku_Linux_x64.zip" size="22879244" type="application/zip"/>
+        <implementation version="2.0.0.2" released="2024-07-28" stability="stable" id="2.0.0.2-Linux-aarch64">
+            <manifest-digest sha256new="B432MZS3OP4Y5MVEAQ34T4UGFMND7BQL4TKYCFCTGLANOLN7NNUQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.2/APSudoku_Linux_arm64.zip" size="22002026"/>
         </implementation>
-        <implementation id="Linux-x86_64-2.0.0.2" released="2024-07-28" stability="stable" version="2.0.0.2" arch="Linux-x86_64">
-            <manifest-digest sha256new="VJW4VQH7TTUFNUC6G6JTWB3E7AGGVQ5OWTYNTYO5YFGLY2LS3HOA"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.2/APSudoku_Linux_x64.zip" size="22881104" type="application/zip"/>
+        <implementation version="2.0.0.3" released="2024-07-28" stability="stable" id="2.0.0.3-Linux-aarch64">
+            <manifest-digest sha256new="UBSCBDC6JJTNVX54KYZEC6DL4QF3A6QSIMWMASRT24B4QSOZT6VQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.3/APSudoku_Linux_arm64.zip" size="22002063"/>
         </implementation>
-        <implementation id="Linux-x86_64-2.0.0.3" released="2024-07-28" stability="stable" version="2.0.0.3" arch="Linux-x86_64">
-            <manifest-digest sha256new="2YWP3VVNAFYSF5FXJ2TTV34ULOQQT5MWE42X7KHFM6ZXG4QCLRMQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.3/APSudoku_Linux_x64.zip" size="22881141" type="application/zip"/>
+        <implementation version="2.0.0.4" released="2024-07-29" stability="stable" id="2.0.0.4-Linux-aarch64">
+            <manifest-digest sha256new="VYQUPTPSFVW2BVYHMVY4PSGW6T7TRX4QQNI5UED4P66KJW3J53KQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.4/APSudoku_Linux_arm64.zip" size="22002610"/>
         </implementation>
-        <implementation id="Linux-x86_64-2.0.0.4" released="2024-07-29" stability="stable" version="2.0.0.4" arch="Linux-x86_64">
-            <manifest-digest sha256new="FBTAF7L53HWPBTE3MZUZI727A2ABFRVC5ZADXIWQSYDPGZJCUBAQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.4/APSudoku_Linux_x64.zip" size="22881688" type="application/zip"/>
+        <implementation version="2.0.0.5" released="2024-09-28" stability="stable" id="2.0.0.5-Linux-aarch64">
+            <manifest-digest sha256new="TOUUZO4KCIO2MUNALYUGO3UQH3JMMURUUKYEB54SVMHI4IXSAVQQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.5/APSudoku_Linux_arm64.zip" size="23629679"/>
         </implementation>
-        <implementation id="Linux-x86_64-2.0.0.5" released="2024-09-28" stability="stable" version="2.0.0.5" arch="Linux-x86_64">
-            <manifest-digest sha256new="LFFCW2APWC64COUKHEGX5GEEBA2BKSDV5QEYHFCDOV4K5GXAW7TA"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.5/APSudoku_Linux_x64.zip" size="24549184" type="application/zip"/>
+        <implementation version="2.1.0" released="2024-12-22" stability="stable" id="2.1.0-Linux-aarch64">
+            <manifest-digest sha256new="BEOYAMZI63GIPUHBCCHQAUC564NLG4BGOM3NRQ5PQRR4RRCXRSVQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.1.0/APSudoku_Linux_arm64.zip" size="23630061"/>
         </implementation>
-        <implementation id="Linux-x86_64-2.1.0" released="2024-12-22" stability="stable" version="2.1.0" arch="Linux-x86_64">
-            <manifest-digest sha256new="KGEA3M4AFWSEMYEFHOUWFP6NHOSWQNI4AUE33SHLLBAUH5F3VSPQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.1.0/APSudoku_Linux_x64.zip" size="24549607" type="application/zip"/>
+        <implementation version="3.0.0" released="2025-03-10" stability="stable" id="3.0.0-Linux-aarch64">
+            <manifest-digest sha256new="SJARSGNQFNLLVJFT5NEE4MCFOUS7ZP7VWKUF2GAMSI3E55ZDJSHA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.0.0/APSudoku_Linux_arm64.zip" size="25183803"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.0.0" released="2025-03-10" stability="stable" version="3.0.0" arch="Linux-x86_64">
-            <manifest-digest sha256new="3WJXROS5LPGKRL74A7OWH22MMOKMHLKZ746OX56GMWEACTFNPQCA"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.0.0/APSudoku_Linux_x64.zip" size="26296444" type="application/zip"/>
+        <implementation version="3.0.1" released="2025-03-10" stability="stable" id="3.0.1-Linux-aarch64">
+            <manifest-digest sha256new="WOWUXTMZAQDG7UYEJ4PZNYDOZUWGSBDHR73ID4VKPSCYF7T7Q2LA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.0.1/APSudoku_Linux_arm64.zip" size="25183812"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.0.1" released="2025-03-10" stability="stable" version="3.0.1" arch="Linux-x86_64">
-            <manifest-digest sha256new="KMMFCMDTIOFMTC4537V7AYY26ATLO7PEQLNUFM6GDZMECGAPUNAA"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.0.1/APSudoku_Linux_x64.zip" size="26296453" type="application/zip"/>
+        <implementation version="3.0.2" released="2025-03-29" stability="stable" id="3.0.2-Linux-aarch64">
+            <manifest-digest sha256new="AYE4ECQHVU3ZNXBPOMCVXA7LZGJO2A634VTYCQ45YOYYUCFXHX2Q"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.0.2/APSudoku_Linux_arm64.zip" size="25183459"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.0.2" released="2025-03-29" stability="stable" version="3.0.2" arch="Linux-x86_64">
-            <manifest-digest sha256new="MATRGQUZ6LOC3N4TUMLM4RFN2CDMJKGO2GBBWAJZDTFIERVZG4PA"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.0.2/APSudoku_Linux_x64.zip" size="26296100" type="application/zip"/>
+        <implementation version="3.1.0" released="2025-04-20" stability="stable" id="3.1.0-Linux-aarch64">
+            <manifest-digest sha256new="SEGWPEUJCBDXQC4KFCCV6SHSR6ZTAIOB5KL4LMBLHQY6YBX5S4FQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.0/APSudoku_Linux_arm64.zip" size="25186190"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.1.0" released="2025-04-20" stability="stable" version="3.1.0" arch="Linux-x86_64">
-            <manifest-digest sha256new="L5I5FNZ2ZKDTXL2F7VEGKSNRP4HLEITCHGCGSUCG6UFIXPAALV2A"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.0/APSudoku_Linux_x64.zip" size="26298831" type="application/zip"/>
+        <implementation version="3.1.1" released="2025-04-24" stability="stable" id="3.1.1-Linux-aarch64">
+            <manifest-digest sha256new="OH6ZRMSQIAHAZFUIO2PA2KMK675EVO5TZ4S533TZ6QFSTQXNMOOQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.1/APSudoku_Linux_arm64.zip" size="25210289"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.1.1" released="2025-04-24" stability="stable" version="3.1.1" arch="Linux-x86_64">
-            <manifest-digest sha256new="I3ZXAV3GY6HFCJA5DAHZKWTCKJ3ZZAYBENNJ3KQQWDVDT6BSALOA"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.1/APSudoku_Linux_x64.zip" size="26313898" type="application/zip"/>
+        <implementation version="3.1.2" released="2025-05-07" stability="stable" id="3.1.2-Linux-aarch64">
+            <manifest-digest sha256new="HSCFFX42AJHEHS4YLEZNFRVLZLXBJO4AJAX643IVYDHYV4Y4DFOA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.2/APSudoku_Linux_arm64.zip" size="29797053"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.1.2" released="2025-05-07" stability="stable" version="3.1.2" arch="Linux-x86_64">
-            <manifest-digest sha256new="IQK3GDO5N7V5OCQ75LQ3TAJC2MFRDNBTLSRZYOPBKE7T26FXRN5Q"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.2/APSudoku_Linux_x64.zip" size="30900662" type="application/zip"/>
+        <implementation version="3.1.3" released="2025-05-09" stability="stable" id="3.1.3-Linux-aarch64">
+            <manifest-digest sha256new="5SNT7Q5VGEOXYMUODJXJJLIA66ERKMCTQ3FPF4YJDRQUHTIDHP6A"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.3/APSudoku_Linux_arm64.zip" size="29799174"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.1.3" released="2025-05-09" stability="stable" version="3.1.3" arch="Linux-x86_64">
-            <manifest-digest sha256new="YILIFZS4UMA54LFHCL6SNP7G7IQHCPVV7OFSSEYHFV2RNHMXSKZA"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.3/APSudoku_Linux_x64.zip" size="30902783" type="application/zip"/>
+        <implementation version="3.1.4" released="2025-05-12" stability="stable" id="3.1.4-Linux-aarch64">
+            <manifest-digest sha256new="EGF24XZQ2QPCAXCVFZWAAH7426K5DN3G7L3FRE4QVWFY7Q5PYCFA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.4/APSudoku_Linux_arm64.zip" size="29800233"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.1.4" released="2025-05-12" stability="stable" version="3.1.4" arch="Linux-x86_64">
-            <manifest-digest sha256new="KNEBF5B6SNWXFRH4S6E6TJR2MSHGIXO6OHKZB7P2RZE4RRVFUG3A"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.4/APSudoku_Linux_x64.zip" size="30903842" type="application/zip"/>
+        <implementation version="3.1.5" released="2025-05-12" stability="stable" id="3.1.5-Linux-aarch64">
+            <manifest-digest sha256new="S3IWWQWOCHNVU2NTBUOIBGWHHST5EXIKKTD6FAUSMB5LV7GJD5SA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.5/APSudoku_Linux_arm64.zip" size="29800305"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.1.5" released="2025-05-12" stability="stable" version="3.1.5" arch="Linux-x86_64">
-            <manifest-digest sha256new="U33UIXIJDKSI5I7WK6HDBZ45GI25OODBF2YKA6YZGLOGOK7OKZLA"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.5/APSudoku_Linux_x64.zip" size="30903914" type="application/zip"/>
+        <implementation version="3.1.6" released="2025-05-18" stability="stable" id="3.1.6-Linux-aarch64">
+            <manifest-digest sha256new="S3Y4KYN2ZCW2HZXVDTCKNLAE7IJWU4VXY6B2KR5SLEOQ426HMPWA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.6/APSudoku_Linux_arm64.zip" size="29800679"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.1.6" released="2025-05-18" stability="stable" version="3.1.6" arch="Linux-x86_64">
-            <manifest-digest sha256new="6WF7YFRQ5XARZM73LWDXAYNYCNDULI6QIV5IPSLCYJUHIHLC7KJQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.6/APSudoku_Linux_x64.zip" size="30904288" type="application/zip"/>
+        <implementation version="3.1.7" released="2025-05-30" stability="stable" id="3.1.7-Linux-aarch64">
+            <manifest-digest sha256new="76YPPZY4GU4T7J2QJ244C46ILYKGBOAS76WZ2LHXELSBRET2E2UQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.7/APSudoku_Linux_arm64.zip" size="29803214"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.1.7" released="2025-05-30" stability="stable" version="3.1.7" arch="Linux-x86_64">
-            <manifest-digest sha256new="CNRLD6NYWOLQONIGOFFJN5RUEZTA7UGUIRO6IY42TAAGM23FJ4IQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.7/APSudoku_Linux_x64.zip" size="30906823" type="application/zip"/>
+        <implementation version="3.1.8" released="2025-06-04" stability="stable" id="3.1.8-Linux-aarch64">
+            <manifest-digest sha256new="GXPVUOKP2U2T5GROVVSMLJTJMJBGSMUWGEZKW3C2XTVG7JCNSMWA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.8/APSudoku_Linux_arm64.zip" size="29804057"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.1.8" released="2025-06-04" stability="stable" version="3.1.8" arch="Linux-x86_64">
-            <manifest-digest sha256new="ADWUTQHWTQGMC4U3NSXJV3GAQBDCU5RSSCIA5OZFOGKKAKLKBY4A"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.8/APSudoku_Linux_x64.zip" size="30907666" type="application/zip"/>
+        <implementation version="3.1.9" released="2025-06-07" stability="stable" id="3.1.9-Linux-aarch64">
+            <manifest-digest sha256new="G7EA2XLLIXO5DIANTLUJ7BZA3PHS37KIBSTF4Z3RZTEJGRWXRTHA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.9/APSudoku_Linux_arm64.zip" size="29804066"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.1.9" released="2025-06-07" stability="stable" version="3.1.9" arch="Linux-x86_64">
-            <manifest-digest sha256new="DOA5U2VORC22KQIKJO5K6GW3DKVN7RFTPXRZC6QMD7WTIHSE5F4A"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.9/APSudoku_Linux_x64.zip" size="30907675" type="application/zip"/>
+        <implementation version="3.1.10" released="2025-07-21" stability="stable" id="3.1.10-Linux-aarch64">
+            <manifest-digest sha256new="56P6IBU2OGYUDRZFILGYJH5UN5QP42NJKHT2CQVV5YKENMBL7KEA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.10/APSudoku_Linux_arm64.zip" size="29804089"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.1.10" released="2025-07-21" stability="stable" version="3.1.10" arch="Linux-x86_64">
-            <manifest-digest sha256new="ZM5SZT3DHQSMV33ZQ36X7MOTKOSCJ2XCXK2PKHSLCCUV77IIXNWQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.10/APSudoku_Linux_x64.zip" size="30907698" type="application/zip"/>
-        </implementation>
-        <implementation id="Linux-aarch64-3.1.11" released="2025-07-25" stability="stable" version="3.1.11" arch="Linux-aarch64">
+        <implementation version="3.1.11" released="2025-07-25" stability="stable" id="3.1.11-Linux-aarch64">
             <manifest-digest sha256new="RUGRQP6OC4FTQEKVCQAJSPWCK2EX6FQSBCTWMXV3TAVRZZHKOVCQ"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.11/APSudoku_Linux_arm64.zip" size="29804105" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.1.11" released="2025-07-25" stability="stable" version="3.1.11" arch="Linux-x86_64">
-            <manifest-digest sha256new="CUMCFRUUAAN5WPHX3RBVSYUYS6LB4364K3ZDTMZJTCC7QR3KI7CQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.11/APSudoku_Linux_x64.zip" size="30907714" type="application/zip"/>
-        </implementation>
-        <implementation id="Linux-aarch64-3.1.12" released="2025-11-20" stability="stable" version="3.1.12" arch="Linux-aarch64">
+        <implementation version="3.1.12" released="2025-11-20" stability="stable" id="3.1.12-Linux-aarch64">
             <manifest-digest sha256new="2WGF4ZLOL6NJSIPU5IJDM7WFXNRH3YSSAVDCP2WBLJUZ2AELSQJQ"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.12/APSudoku_Linux_arm64.zip" size="29803879" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.1.12" released="2025-11-20" stability="stable" version="3.1.12" arch="Linux-x86_64">
-            <manifest-digest sha256new="RGY7LCAQOSSTSO5WC5UJYSO4DQVF3OUN66N7QQML5D23G3XA52UQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.12/APSudoku_Linux_x64.zip" size="30907488" type="application/zip"/>
-        </implementation>
-        <implementation id="Linux-aarch64-3.2.0" released="2025-12-25" stability="stable" version="3.2.0" arch="Linux-aarch64">
+        <implementation version="3.2.0" released="2025-12-25" stability="stable" id="3.2.0-Linux-aarch64">
             <manifest-digest sha256new="FG52PCWHNEMV3ZVP2EYNDQ3WYMJI26H4WWEPIOWCWSEITDUFP4HA"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.2.0/APSudoku_Linux_arm64.zip" size="29804776" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.2.0" released="2025-12-25" stability="stable" version="3.2.0" arch="Linux-x86_64">
-            <manifest-digest sha256new="YPLQXE3AYIPY4CYRPPEIFGACGS7XA4BK2G7BPBVN5WIDRUEG4RAQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.2.0/APSudoku_Linux_x64.zip" size="30908385" type="application/zip"/>
-        </implementation>
-        <implementation id="Linux-aarch64-3.2.1" released="2026-01-05" stability="stable" version="3.2.1" arch="Linux-aarch64">
+        <implementation version="3.2.1" released="2026-01-05" stability="stable" id="3.2.1-Linux-aarch64">
             <manifest-digest sha256new="LH3XB7X2GGYXJBFFSURYQQEKDOQK3NY3CIXIYFSZEDSYSNS4ZXKQ"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.2.1/APSudoku_Linux_arm64.zip" size="29805496" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.2.1" released="2026-01-05" stability="stable" version="3.2.1" arch="Linux-x86_64">
-            <manifest-digest sha256new="GZ5CQZ7S6XVXUTO46HGVXC3AXGUGAXM7OUERYR2HTWKFXJRLUIEQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.2.1/APSudoku_Linux_x64.zip" size="30909105" type="application/zip"/>
-        </implementation>
-        <implementation id="Linux-aarch64-3.2.2" released="2026-01-14" stability="stable" version="3.2.2" arch="Linux-aarch64">
+        <implementation version="3.2.2" released="2026-01-14" stability="stable" id="3.2.2-Linux-aarch64">
             <manifest-digest sha256new="A5TY7QQE77J5JEUJPSI2E7IBMRJHSZI7UKDUL7UNQFRBXSC566DA"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.2.2/APSudoku_Linux_arm64_3_2_2.zip" size="29806687" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.2.2" released="2026-01-14" stability="stable" version="3.2.2" arch="Linux-x86_64">
-            <manifest-digest sha256new="IMOA7PKETNQUP6IUGGIM33665DHEXAYUPE5SFAXJABYSJYKW7HSQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.2.2/APSudoku_Linux_x64_3_2_2.zip" size="30910296" type="application/zip"/>
-        </implementation>
-        <implementation id="Linux-aarch64-3.3.0" released="2026-03-15" stability="stable" version="3.3.0" arch="Linux-aarch64">
+        <implementation version="3.3.0" released="2026-03-15" stability="stable" id="3.3.0-Linux-aarch64">
             <manifest-digest sha256new="AH26WY74SJ5CHUL5LASA6HZEZHWNR55CQ3YSFTBEUCH3AVFT6UFQ"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.3.0/APSudoku_Linux_arm64_3_3_0.zip" size="29808343" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.3.0" released="2026-03-15" stability="stable" version="3.3.0" arch="Linux-x86_64">
-            <manifest-digest sha256new="SRASUT6P7AYBETZFFIYVZLPRAWMBA32C6V4NFD2TKVNM52VZHMTQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.3.0/APSudoku_Linux_x64_3_3_0.zip" size="30911952" type="application/zip"/>
-        </implementation>
-        <implementation id="Linux-aarch64-3.3.1" released="2026-03-15" stability="stable" version="3.3.1" arch="Linux-aarch64">
+        <implementation version="3.3.1" released="2026-03-15" stability="stable" id="3.3.1-Linux-aarch64">
             <manifest-digest sha256new="2M45QOA3LHVDLQGPDOYJMIP5LUF4IKCGJY5F5OOLZHKJU3Z7QEPA"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.3.1/APSudoku_Linux_arm64_3_3_1.zip" size="29808495" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.3.1" released="2026-03-15" stability="stable" version="3.3.1" arch="Linux-x86_64">
-            <manifest-digest sha256new="73RUN6XOAUE2PE46UP35SZLOB6GSCHAJSGPBGUSM24TQNCQXFIWA"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.3.1/APSudoku_Linux_x64_3_3_1.zip" size="30912104" type="application/zip"/>
-        </implementation>
-        <implementation id="Linux-aarch64-3.3.2" released="2026-04-13" stability="stable" version="3.3.2" arch="Linux-aarch64">
+        <implementation version="3.3.2" released="2026-04-13" stability="stable" id="3.3.2-Linux-aarch64">
             <manifest-digest sha256new="PTY3KBJBEFDL634QFSUCH2CGYKSR4FOH43M4IFHNOA4AZKKOABUA"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.3.2/APSudoku_Linux_arm64_3_3_2.zip" size="29809230" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.3.2" released="2026-04-13" stability="stable" version="3.3.2" arch="Linux-x86_64">
+        <implementation version="4.0.0" released="2026-08-29" stability="stable" id="4.0.0-Linux-aarch64">
+            <manifest-digest sha256new="ZPCCKRFFF6KCRM23YFM5S6K3YGRZRMOEOIOBYVBQ4L5HGT2QJZQQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/4.0.0/APSudoku_Linux_arm64_4_0_0.zip" size="29809314"/>
+        </implementation>
+    </group>
+    <group arch="Linux-x86_64">
+        <command name="run" path="APSudoku_Linux_x64"/>
+        <implementation version="2.0.0.0" released="2024-07-15" stability="stable" id="2.0.0.0-Linux-x86_64">
+            <manifest-digest sha256new="6GUIXGHWEKMZAMHCGJV3PJMZIX6F6BPEYJDRBIGQOA35MDSHKWQQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.0/APSudoku_Linux_x64.zip" size="22867694" type="application/zip"/>
+        </implementation>
+        <implementation version="2.0.0.1" released="2024-07-16" stability="stable" id="2.0.0.1-Linux-x86_64">
+            <manifest-digest sha256new="3SRJUAFLCCK3PV6QWRQU7NU3POKQ3TYC5FYG7J5XMHKGRJU4SBAA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.1/APSudoku_Linux_x64.zip" size="22879244" type="application/zip"/>
+        </implementation>
+        <implementation version="2.0.0.2" released="2024-07-28" stability="stable" id="2.0.0.2-Linux-x86_64">
+            <manifest-digest sha256new="VJW4VQH7TTUFNUC6G6JTWB3E7AGGVQ5OWTYNTYO5YFGLY2LS3HOA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.2/APSudoku_Linux_x64.zip" size="22881104" type="application/zip"/>
+        </implementation>
+        <implementation version="2.0.0.3" released="2024-07-28" stability="stable" id="2.0.0.3-Linux-x86_64">
+            <manifest-digest sha256new="2YWP3VVNAFYSF5FXJ2TTV34ULOQQT5MWE42X7KHFM6ZXG4QCLRMQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.3/APSudoku_Linux_x64.zip" size="22881141" type="application/zip"/>
+        </implementation>
+        <implementation version="2.0.0.4" released="2024-07-29" stability="stable" id="2.0.0.4-Linux-x86_64">
+            <manifest-digest sha256new="FBTAF7L53HWPBTE3MZUZI727A2ABFRVC5ZADXIWQSYDPGZJCUBAQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.4/APSudoku_Linux_x64.zip" size="22881688" type="application/zip"/>
+        </implementation>
+        <implementation version="2.0.0.5" released="2024-09-28" stability="stable" id="2.0.0.5-Linux-x86_64">
+            <manifest-digest sha256new="LFFCW2APWC64COUKHEGX5GEEBA2BKSDV5QEYHFCDOV4K5GXAW7TA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.5/APSudoku_Linux_x64.zip" size="24549184" type="application/zip"/>
+        </implementation>
+        <implementation version="2.1.0" released="2024-12-22" stability="stable" id="2.1.0-Linux-x86_64">
+            <manifest-digest sha256new="KGEA3M4AFWSEMYEFHOUWFP6NHOSWQNI4AUE33SHLLBAUH5F3VSPQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.1.0/APSudoku_Linux_x64.zip" size="24549607" type="application/zip"/>
+        </implementation>
+        <implementation version="3.0.0" released="2025-03-10" stability="stable" id="3.0.0-Linux-x86_64">
+            <manifest-digest sha256new="3WJXROS5LPGKRL74A7OWH22MMOKMHLKZ746OX56GMWEACTFNPQCA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.0.0/APSudoku_Linux_x64.zip" size="26296444" type="application/zip"/>
+        </implementation>
+        <implementation version="3.0.1" released="2025-03-10" stability="stable" id="3.0.1-Linux-x86_64">
+            <manifest-digest sha256new="KMMFCMDTIOFMTC4537V7AYY26ATLO7PEQLNUFM6GDZMECGAPUNAA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.0.1/APSudoku_Linux_x64.zip" size="26296453" type="application/zip"/>
+        </implementation>
+        <implementation version="3.0.2" released="2025-03-29" stability="stable" id="3.0.2-Linux-x86_64">
+            <manifest-digest sha256new="MATRGQUZ6LOC3N4TUMLM4RFN2CDMJKGO2GBBWAJZDTFIERVZG4PA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.0.2/APSudoku_Linux_x64.zip" size="26296100" type="application/zip"/>
+        </implementation>
+        <implementation version="3.1.0" released="2025-04-20" stability="stable" id="3.1.0-Linux-x86_64">
+            <manifest-digest sha256new="L5I5FNZ2ZKDTXL2F7VEGKSNRP4HLEITCHGCGSUCG6UFIXPAALV2A"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.0/APSudoku_Linux_x64.zip" size="26298831" type="application/zip"/>
+        </implementation>
+        <implementation version="3.1.1" released="2025-04-24" stability="stable" id="3.1.1-Linux-x86_64">
+            <manifest-digest sha256new="I3ZXAV3GY6HFCJA5DAHZKWTCKJ3ZZAYBENNJ3KQQWDVDT6BSALOA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.1/APSudoku_Linux_x64.zip" size="26313898" type="application/zip"/>
+        </implementation>
+        <implementation version="3.1.2" released="2025-05-07" stability="stable" id="3.1.2-Linux-x86_64">
+            <manifest-digest sha256new="IQK3GDO5N7V5OCQ75LQ3TAJC2MFRDNBTLSRZYOPBKE7T26FXRN5Q"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.2/APSudoku_Linux_x64.zip" size="30900662" type="application/zip"/>
+        </implementation>
+        <implementation version="3.1.3" released="2025-05-09" stability="stable" id="3.1.3-Linux-x86_64">
+            <manifest-digest sha256new="YILIFZS4UMA54LFHCL6SNP7G7IQHCPVV7OFSSEYHFV2RNHMXSKZA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.3/APSudoku_Linux_x64.zip" size="30902783" type="application/zip"/>
+        </implementation>
+        <implementation version="3.1.4" released="2025-05-12" stability="stable" id="3.1.4-Linux-x86_64">
+            <manifest-digest sha256new="KNEBF5B6SNWXFRH4S6E6TJR2MSHGIXO6OHKZB7P2RZE4RRVFUG3A"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.4/APSudoku_Linux_x64.zip" size="30903842" type="application/zip"/>
+        </implementation>
+        <implementation version="3.1.5" released="2025-05-12" stability="stable" id="3.1.5-Linux-x86_64">
+            <manifest-digest sha256new="U33UIXIJDKSI5I7WK6HDBZ45GI25OODBF2YKA6YZGLOGOK7OKZLA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.5/APSudoku_Linux_x64.zip" size="30903914" type="application/zip"/>
+        </implementation>
+        <implementation version="3.1.6" released="2025-05-18" stability="stable" id="3.1.6-Linux-x86_64">
+            <manifest-digest sha256new="6WF7YFRQ5XARZM73LWDXAYNYCNDULI6QIV5IPSLCYJUHIHLC7KJQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.6/APSudoku_Linux_x64.zip" size="30904288" type="application/zip"/>
+        </implementation>
+        <implementation version="3.1.7" released="2025-05-30" stability="stable" id="3.1.7-Linux-x86_64">
+            <manifest-digest sha256new="CNRLD6NYWOLQONIGOFFJN5RUEZTA7UGUIRO6IY42TAAGM23FJ4IQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.7/APSudoku_Linux_x64.zip" size="30906823" type="application/zip"/>
+        </implementation>
+        <implementation version="3.1.8" released="2025-06-04" stability="stable" id="3.1.8-Linux-x86_64">
+            <manifest-digest sha256new="ADWUTQHWTQGMC4U3NSXJV3GAQBDCU5RSSCIA5OZFOGKKAKLKBY4A"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.8/APSudoku_Linux_x64.zip" size="30907666" type="application/zip"/>
+        </implementation>
+        <implementation version="3.1.9" released="2025-06-07" stability="stable" id="3.1.9-Linux-x86_64">
+            <manifest-digest sha256new="DOA5U2VORC22KQIKJO5K6GW3DKVN7RFTPXRZC6QMD7WTIHSE5F4A"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.9/APSudoku_Linux_x64.zip" size="30907675" type="application/zip"/>
+        </implementation>
+        <implementation version="3.1.10" released="2025-07-21" stability="stable" id="3.1.10-Linux-x86_64">
+            <manifest-digest sha256new="ZM5SZT3DHQSMV33ZQ36X7MOTKOSCJ2XCXK2PKHSLCCUV77IIXNWQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.10/APSudoku_Linux_x64.zip" size="30907698" type="application/zip"/>
+        </implementation>
+        <implementation version="3.1.11" released="2025-07-25" stability="stable" id="3.1.11-Linux-x86_64">
+            <manifest-digest sha256new="CUMCFRUUAAN5WPHX3RBVSYUYS6LB4364K3ZDTMZJTCC7QR3KI7CQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.11/APSudoku_Linux_x64.zip" size="30907714" type="application/zip"/>
+        </implementation>
+        <implementation version="3.1.12" released="2025-11-20" stability="stable" id="3.1.12-Linux-x86_64">
+            <manifest-digest sha256new="RGY7LCAQOSSTSO5WC5UJYSO4DQVF3OUN66N7QQML5D23G3XA52UQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.12/APSudoku_Linux_x64.zip" size="30907488" type="application/zip"/>
+        </implementation>
+        <implementation version="3.2.0" released="2025-12-25" stability="stable" id="3.2.0-Linux-x86_64">
+            <manifest-digest sha256new="YPLQXE3AYIPY4CYRPPEIFGACGS7XA4BK2G7BPBVN5WIDRUEG4RAQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.2.0/APSudoku_Linux_x64.zip" size="30908385" type="application/zip"/>
+        </implementation>
+        <implementation version="3.2.1" released="2026-01-05" stability="stable" id="3.2.1-Linux-x86_64">
+            <manifest-digest sha256new="GZ5CQZ7S6XVXUTO46HGVXC3AXGUGAXM7OUERYR2HTWKFXJRLUIEQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.2.1/APSudoku_Linux_x64.zip" size="30909105" type="application/zip"/>
+        </implementation>
+        <implementation version="3.2.2" released="2026-01-14" stability="stable" id="3.2.2-Linux-x86_64">
+            <manifest-digest sha256new="IMOA7PKETNQUP6IUGGIM33665DHEXAYUPE5SFAXJABYSJYKW7HSQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.2.2/APSudoku_Linux_x64_3_2_2.zip" size="30910296" type="application/zip"/>
+        </implementation>
+        <implementation version="3.3.0" released="2026-03-15" stability="stable" id="3.3.0-Linux-x86_64">
+            <manifest-digest sha256new="SRASUT6P7AYBETZFFIYVZLPRAWMBA32C6V4NFD2TKVNM52VZHMTQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.3.0/APSudoku_Linux_x64_3_3_0.zip" size="30911952" type="application/zip"/>
+        </implementation>
+        <implementation version="3.3.1" released="2026-03-15" stability="stable" id="3.3.1-Linux-x86_64">
+            <manifest-digest sha256new="73RUN6XOAUE2PE46UP35SZLOB6GSCHAJSGPBGUSM24TQNCQXFIWA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.3.1/APSudoku_Linux_x64_3_3_1.zip" size="30912104" type="application/zip"/>
+        </implementation>
+        <implementation version="3.3.2" released="2026-04-13" stability="stable" id="3.3.2-Linux-x86_64">
             <manifest-digest sha256new="BPVU6IFBGRVJ4LOTTRTB3SEBRQUHW73FMDP5SSXXJKZBNUX42POA"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.3.2/APSudoku_Linux_x64_3_3_2.zip" size="30912839" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-aarch64-4.0.0" released="2026-08-29" stability="stable" version="4.0.0" arch="Linux-aarch64">
-            <manifest-digest sha256new="ZPCCKRFFF6KCRM23YFM5S6K3YGRZRMOEOIOBYVBQ4L5HGT2QJZQQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/4.0.0/APSudoku_Linux_arm64_4_0_0.zip" size="29809314" type="application/zip"/>
-        </implementation>
-        <implementation id="Linux-x86_64-4.0.0" released="2026-08-29" stability="stable" version="4.0.0" arch="Linux-x86_64">
+        <implementation version="4.0.0" released="2026-08-29" stability="stable" id="4.0.0-Linux-x86_64">
             <manifest-digest sha256new="6GK5WC5KXFAEO6WKL7GEPUZAEBCR2VRVPRDVRF7KFUGFQO3LGTRA"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/4.0.0/APSudoku_Linux_x64_4_0_0.zip" size="30912923" type="application/zip"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/4.0.0/APSudoku_Linux_x64_4_0_0.zip" size="30912923"/>
         </implementation>
     </group>
-    <group>
+    <group arch="Windows-x86_64">
         <command name="run" path="APSudoku_Win_x64.exe"/>
-        <implementation id="Windows-x86_64-3.1.11" released="2025-07-25" stability="stable" version="3.1.11" arch="Windows-x86_64">
+        <implementation version="2.0.0.0" released="2024-07-15" stability="stable" id="2.0.0.0-Windows-x86_64">
+            <manifest-digest sha256new="T4CSPW2TKPYPMVTQ37URS6YZJRV5FXNEVEO5MWSAOC7IF3ISGXTQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.0/APSudoku_Win_x64.zip" size="25964578"/>
+        </implementation>
+        <implementation version="2.0.0.1" released="2024-07-16" stability="stable" id="2.0.0.1-Windows-x86_64">
+            <manifest-digest sha256new="356TNRSMTDIJRTYV6LUJNRV7TS62DCFPFU7SHV6GHCFLAMQ33NHQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.1/APSudoku_Win_x64.zip" size="25976131"/>
+        </implementation>
+        <implementation version="2.0.0.2" released="2024-07-28" stability="stable" id="2.0.0.2-Windows-x86_64">
+            <manifest-digest sha256new="QSZP3EFZDIVNHRM7PDPOANEPW67AKJQMOPV2NRWHO2VJ24L2LTUQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.2/APSudoku_Win_x64.zip" size="25977990"/>
+        </implementation>
+        <implementation version="2.0.0.3" released="2024-07-28" stability="stable" id="2.0.0.3-Windows-x86_64">
+            <manifest-digest sha256new="RR37GCWBOMIYLXKS52LCH2EDQGVN7VM5CGJ7U6PJP5HMSUPFQZ6A"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.3/APSudoku_Win_x64.zip" size="25978028"/>
+        </implementation>
+        <implementation version="2.0.0.4" released="2024-07-29" stability="stable" id="2.0.0.4-Windows-x86_64">
+            <manifest-digest sha256new="M3ZVIP4JD4FB73CMKMESFYKICZHY5U3J3AYK4EW3FX5HGQOBR3KQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.4/APSudoku_Win_x64.zip" size="25978574"/>
+        </implementation>
+        <implementation version="2.0.0.5" released="2024-09-28" stability="stable" id="2.0.0.5-Windows-x86_64">
+            <manifest-digest sha256new="4FYNZU4I3JV3EWQCB37EGFEEDB2U7OBMK5MTHLU7I5OUH4JVMQ6Q"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.0.0.5/APSudoku_Win_x64.zip" size="30573009"/>
+        </implementation>
+        <implementation version="2.1.0" released="2024-12-22" stability="stable" id="2.1.0-Windows-x86_64">
+            <manifest-digest sha256new="GAHHPXSMRZSQIUUFFYHOKMXKGOD77Z66PIZVTFRNHQAUE2QOALDQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/2.1.0/APSudoku_Win_x64.zip" size="30573369"/>
+        </implementation>
+        <implementation version="3.0.0" released="2025-03-10" stability="stable" id="3.0.0-Windows-x86_64">
+            <manifest-digest sha256new="MPWQ3Q2HDXFCIK5A32E4NENNZ5UFSL435E3GYYPRMKDABTHWMOQQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.0.0/APSudoku_Win_x64.zip" size="33664187"/>
+        </implementation>
+        <implementation version="3.0.1" released="2025-03-10" stability="stable" id="3.0.1-Windows-x86_64">
+            <manifest-digest sha256new="CEON3BSHPGVQM4W72WBEXDBR6TJQAFDFG4LSXLLJEB6VSL4DH4RQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.0.1/APSudoku_Win_x64.zip" size="33664196"/>
+        </implementation>
+        <implementation version="3.0.2" released="2025-03-29" stability="stable" id="3.0.2-Windows-x86_64">
+            <manifest-digest sha256new="EPYKZN533LIW2JCTNNF5IECCBTZOJJR3GLODKYNEPXKRHSZM7JGQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.0.2/APSudoku_Win_x64.zip" size="33663846"/>
+        </implementation>
+        <implementation version="3.1.0" released="2025-04-20" stability="stable" id="3.1.0-Windows-x86_64">
+            <manifest-digest sha256new="DV6PEZKKKTW5VOSCFSEHCCPL5CRACY3FQ6HZDYFQYN3ULEPCI4BQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.0/APSudoku_Win_x64.zip" size="33666579"/>
+        </implementation>
+        <implementation version="3.1.1" released="2025-04-24" stability="stable" id="3.1.1-Windows-x86_64">
+            <manifest-digest sha256new="I4LZ2BZHTQG7I46MXV4U4NFB6LBKYDOTXC57XXKWL7VZ6HJU3FCA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.1/APSudoku_Win_x64.zip" size="33685547"/>
+        </implementation>
+        <implementation version="3.1.2" released="2025-05-07" stability="stable" id="3.1.2-Windows-x86_64">
+            <manifest-digest sha256new="N7WBSECZND2G2GLUJBKYS2AL74FULOH4MGRXIPXMR3IX5HW5WNKQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.2/APSudoku_Win_x64.zip" size="38272314"/>
+        </implementation>
+        <implementation version="3.1.3" released="2025-05-09" stability="stable" id="3.1.3-Windows-x86_64">
+            <manifest-digest sha256new="HY6ACRMBQ4GNFTD47NZBLWVJK3GZLULXXWXPZUNH6F25PS6HZBKQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.3/APSudoku_Win_x64.zip" size="38274436"/>
+        </implementation>
+        <implementation version="3.1.4" released="2025-05-12" stability="stable" id="3.1.4-Windows-x86_64">
+            <manifest-digest sha256new="QIIBFVAFZIJK6LCJKSJYSXKCAUXS5MBV7VHP6AFAG66FCNP322TQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.4/APSudoku_Win_x64.zip" size="38275495"/>
+        </implementation>
+        <implementation version="3.1.5" released="2025-05-12" stability="stable" id="3.1.5-Windows-x86_64">
+            <manifest-digest sha256new="JX5DJS4XLJFN3MHPD6HYU3RRH432GXOLZRXGDZAFLKCIHBHNCZYA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.5/APSudoku_Win_x64.zip" size="38275566"/>
+        </implementation>
+        <implementation version="3.1.6" released="2025-05-18" stability="stable" id="3.1.6-Windows-x86_64">
+            <manifest-digest sha256new="JYAE7SX6BW2KF66VSXS653BNGA76RVBT4DS336DGSMUPG5J3XDOQ"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.6/APSudoku_Win_x64.zip" size="38275941"/>
+        </implementation>
+        <implementation version="3.1.7" released="2025-05-30" stability="stable" id="3.1.7-Windows-x86_64">
+            <manifest-digest sha256new="4H34BOQPJ5FF7BSKXNPJLVZUI3EHHJ6KTNRXDUYRRMEDFNCJYCGA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.7/APSudoku_Win_x64.zip" size="38278475"/>
+        </implementation>
+        <implementation version="3.1.8" released="2025-06-04" stability="stable" id="3.1.8-Windows-x86_64">
+            <manifest-digest sha256new="FOAXS3WJDREGHFA6S3EKWVP7RF3YRGQCG3L6V7LPUXW4UWUA25SA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.8/APSudoku_Win_x64.zip" size="38279319"/>
+        </implementation>
+        <implementation version="3.1.9" released="2025-06-07" stability="stable" id="3.1.9-Windows-x86_64">
+            <manifest-digest sha256new="HLOZXWAV23EHQZWD74CHAHHRTTELE3FHW4V7FW3SCGZVJWW3SYXA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.9/APSudoku_Win_x64.zip" size="38279327"/>
+        </implementation>
+        <implementation version="3.1.10" released="2025-07-21" stability="stable" id="3.1.10-Windows-x86_64">
+            <manifest-digest sha256new="KZULNBRWWB3UGI75IWQ7YVGELTMSYAAE7MBOVPLTGP2S67MZ24KA"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.10/APSudoku_Win_x64.zip" size="38279349"/>
+        </implementation>
+        <implementation version="3.1.11" released="2025-07-25" stability="stable" id="3.1.11-Windows-x86_64">
             <manifest-digest sha256new="I3INEDECH34O3IN4S3DJZSUIHY2MRBIKXZTMMWJXM2CZMMGNRUCQ"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.11/APSudoku_Win_x64.zip" size="38279364" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-3.1.12" released="2025-11-20" stability="stable" version="3.1.12" arch="Windows-x86_64">
+        <implementation version="3.1.12" released="2025-11-20" stability="stable" id="3.1.12-Windows-x86_64">
             <manifest-digest sha256new="7RLSKTPW2QNEWMJ5EGGZE4TE72F73PEX2Y5Q6E7YGK3JCJBLTPUA"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.1.12/APSudoku_Win_x64.zip" size="38279139" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-3.2.0" released="2025-12-25" stability="stable" version="3.2.0" arch="Windows-x86_64">
+        <implementation version="3.2.0" released="2025-12-25" stability="stable" id="3.2.0-Windows-x86_64">
             <manifest-digest sha256new="HHEGLUUXQSRP4QDFJWX4MNW5YQ7ZAYHOJQYP7OH4YA4OFQEUVAHQ"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.2.0/APSudoku_Win_x64.zip" size="38280038" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-3.2.1" released="2026-01-05" stability="stable" version="3.2.1" arch="Windows-x86_64">
+        <implementation version="3.2.1" released="2026-01-05" stability="stable" id="3.2.1-Windows-x86_64">
             <manifest-digest sha256new="5R3PWGVY7WCWQEQFDIOLFXOQ6BVWNCOUDWP7ON3GDB2C3TTOSGHA"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.2.1/APSudoku_Win_x64.zip" size="38280755" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-3.2.2" released="2026-01-14" stability="stable" version="3.2.2" arch="Windows-x86_64">
+        <implementation version="3.2.2" released="2026-01-14" stability="stable" id="3.2.2-Windows-x86_64">
             <manifest-digest sha256new="GH6SSRB5WXE4ML2ID24N47GCDKZK6WKYRA44QHI6NOIP37K5SKAQ"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.2.2/APSudoku_Win_x64_3_2_2.zip" size="38281948" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-3.3.0" released="2026-03-15" stability="stable" version="3.3.0" arch="Windows-x86_64">
+        <implementation version="3.3.0" released="2026-03-15" stability="stable" id="3.3.0-Windows-x86_64">
             <manifest-digest sha256new="GPHA2RWDMQBLMMJ3KD65NWS3FEXSTVFGDBWKJA6JEDXGRCNNLL2A"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.3.0/APSudoku_Win_x64_3_3_0.zip" size="38283604" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-3.3.1" released="2026-03-15" stability="stable" version="3.3.1" arch="Windows-x86_64">
+        <implementation version="3.3.1" released="2026-03-15" stability="stable" id="3.3.1-Windows-x86_64">
             <manifest-digest sha256new="H3COEEXAH7QSAGAULEGZ4TBKI5BJCFUK7PJZOJKVXL6MAK74AF3Q"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.3.1/APSudoku_Win_x64_3_3_1.zip" size="38283753" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-3.3.2" released="2026-04-13" stability="stable" version="3.3.2" arch="Windows-x86_64">
+        <implementation version="3.3.2" released="2026-04-13" stability="stable" id="3.3.2-Windows-x86_64">
             <manifest-digest sha256new="L7HMBAHE5T4PDFY7EBMPSRE4JHHYDN3KCN5QSQTQ6FEBPXI7MJ7Q"/>
             <archive href="https://github.com/APSudoku/APSudoku/releases/download/3.3.2/APSudoku_Win_x64_3_3_2.zip" size="38284491" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-4.0.0" released="2026-08-29" stability="stable" version="4.0.0" arch="Windows-x86_64">
+        <implementation version="4.0.0" released="2026-08-29" stability="stable" id="4.0.0-Windows-x86_64">
             <manifest-digest sha256new="ITOYSZZSURNW5RGJNJXR67SSV7GPHAWGB5AG4HCAJOE6ZASGBRTQ"/>
-            <archive href="https://github.com/APSudoku/APSudoku/releases/download/4.0.0/APSudoku_Win_x64_4_0_0.zip" size="38284575" type="application/zip"/>
+            <archive href="https://github.com/APSudoku/APSudoku/releases/download/4.0.0/APSudoku_Win_x64_4_0_0.zip" size="38284575"/>
         </implementation>
-      </group>
+    </group>
 </interface>

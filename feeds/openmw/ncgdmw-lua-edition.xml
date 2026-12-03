@@ -1,201 +1,201 @@
-<?xml version="1.0" ?>
+<?xml version="1.0" encoding="UTF-8"?>
 <interface xmlns="http://zero-install.sourceforge.net/2004/injector/interface" uri="https://lepideble.github.io/packages/openmw/ncgdmw-lua-edition.xml">
     <name>NCGDMW Lua Edition</name>
     <summary>"Natural Grow" leveling mod where your attributes and level grow automatically as your skills increase</summary>
-    <group arch="*-*">
-        <implementation id="*-*-4.1" released="2025-03-26" version="4.1">
+    <group>
+        <implementation version="4.1" released="2025-03-26" id="4.1">
             <manifest-digest sha256new="XKRFXCL4XJ527ZAKYYAEVOEHARCHD62CI6UVH4T56TPDJNFTXTYA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/183145503/download" size="119722"/>
         </implementation>
-        <implementation id="*-*-4.1.1" released="2025-03-27" version="4.1.1">
+        <implementation version="4.1.1" released="2025-03-27" id="4.1.1">
             <manifest-digest sha256new="75HFK336V7TCSVRDRFQQDWEEKXUFQJPMDBVI6K5XTHTIGC7OXIFA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/183350839/download" size="120097"/>
         </implementation>
-        <implementation id="*-*-4.1.2" released="2025-03-28" version="4.1.2">
+        <implementation version="4.1.2" released="2025-03-28" id="4.1.2">
             <manifest-digest sha256new="Y2PPIUDLAFW4KXNQKZAHVTBMFVG37ZF4GADZ3TBCDMEUPUB35MYA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/183733106/download" size="120504"/>
         </implementation>
-        <implementation id="*-*-4.1.3" released="2025-03-29" version="4.1.3">
+        <implementation version="4.1.3" released="2025-03-29" id="4.1.3">
             <manifest-digest sha256new="TERMMJLSUI6KMM52S2667ZWQUZ74U6DULYZGGWWQZKERC7ESNWTA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/183836220/download" size="120572"/>
         </implementation>
-        <implementation id="*-*-4.1.4" released="2025-03-31" version="4.1.4">
+        <implementation version="4.1.4" released="2025-03-31" id="4.1.4">
             <manifest-digest sha256new="TCWAAPHLIIGU326SEEPC344FWKVGIMRLHUD4UBXSE4VTQPFGG7KA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/184065372/download" size="109272"/>
         </implementation>
-        <implementation id="*-*-4.1.5" released="2025-04-01" version="4.1.5">
+        <implementation version="4.1.5" released="2025-04-01" id="4.1.5">
             <manifest-digest sha256new="QUGLHVQ7BHUHSNYM5GMIYVU4O2WKDMUFT22F3EJKLXSQKN2GTIJA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/184256569/download" size="109277"/>
         </implementation>
-        <implementation id="*-*-4.1.6" released="2025-04-07" version="4.1.6">
+        <implementation version="4.1.6" released="2025-04-07" id="4.1.6">
             <manifest-digest sha256new="DP5Z3V3CV34ZYXW42K62XGNNVOHCUMYFD2KVJLAJQLZZQA6QVEHA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/185642299/download" size="110940"/>
         </implementation>
-        <implementation id="*-*-4.1.7" released="2025-04-16" version="4.1.7">
+        <implementation version="4.1.7" released="2025-04-16" id="4.1.7">
             <manifest-digest sha256new="T25LLANCALDWXOB6AAJU6B7FQKOR7P34SFJS22UI6QNLIE66QNLQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/187629744/download" size="111030"/>
         </implementation>
-        <implementation id="*-*-4.1.8" released="2025-04-18" version="4.1.8">
+        <implementation version="4.1.8" released="2025-04-18" id="4.1.8">
             <manifest-digest sha256new="2HBOD7QR7I3FP7MBJP756TVCYMMFR66ZP2FLZG67B2ETDNO2ZMYQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/187940776/download" size="111060"/>
         </implementation>
-        <implementation id="*-*-4.1.9" released="2025-04-27" version="4.1.9">
+        <implementation version="4.1.9" released="2025-04-27" id="4.1.9">
             <manifest-digest sha256new="I3L6SJ6G3A4P4N2GNQ2UDWGEJW5MSAPGCI3Y7MUWRNNDLGT3YVOA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/189645708/download" size="111086"/>
         </implementation>
-        <implementation id="*-*-4.0" released="2025-03-25" version="4.0">
+        <implementation version="4.0" released="2025-03-25" id="4.0">
             <manifest-digest sha256new="YH26XJCRDMRXA4SASKS3MLIPRDLAZZKEBH6JCYVIPIFZIQFDBRNA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/182893932/download" size="118999"/>
         </implementation>
-        <implementation id="*-*-3.6.4" released="2025-03-20" version="3.6.4">
+        <implementation version="3.6.4" released="2025-03-20" id="3.6.4">
             <manifest-digest sha256new="S6IPMPE6JYNJ6E37XG7RQ42A2VAEYCIKRTF6XM56XD3M37P3MIPA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/181885029/download" size="122496"/>
         </implementation>
-        <implementation id="*-*-3.6.3" released="2025-03-08" version="3.6.3">
+        <implementation version="3.6.3" released="2025-03-08" id="3.6.3">
             <manifest-digest sha256new="6XZ3GM4LKWU4ZEPVQ6FYDQF6A2F2R2ECT2PORUIZRA2DI4KUQCYQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/179580613/download" size="118430"/>
         </implementation>
-        <implementation id="*-*-3.6.2" released="2025-03-05" version="3.6.2">
+        <implementation version="3.6.2" released="2025-03-05" id="3.6.2">
             <manifest-digest sha256new="6EIGND4RHYINDZNIOTRGENBPS7IV23HUXTOJXEOPBABJEWZ2CBEA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/179059864/download" size="118402"/>
         </implementation>
-        <implementation id="*-*-3.6.1" released="2025-03-04" version="3.6.1">
+        <implementation version="3.6.1" released="2025-03-04" id="3.6.1">
             <manifest-digest sha256new="FOXWYSA76AQ43WEAT7I6WSTH6F4TUGQOEDKZGN46HBZIHR3EBZPQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/178788120/download" size="119039"/>
         </implementation>
-        <implementation id="*-*-3.6.0" released="2025-03-03" version="3.6.0">
+        <implementation version="3.6.0" released="2025-03-03" id="3.6.0">
             <manifest-digest sha256new="ULIRM76FSJDCJZUJAS2NEX6F3ANOXEIKWFZOISMB2S4CQYGGYFRA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/178499170/download" size="119034"/>
         </implementation>
-        <implementation id="*-*-3.5.5" released="2025-02-17" version="3.5.5">
+        <implementation version="3.5.5" released="2025-02-17" id="3.5.5">
             <manifest-digest sha256new="6FDMJNPRRZLRPOS7UHDQK7FWMQZ5T2KFVJYR232D57DEZRHNFLGA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/175769745/download" size="135915"/>
         </implementation>
-        <implementation id="*-*-3.5.4" released="2024-12-09" version="3.5.4">
+        <implementation version="3.5.4" released="2024-12-09" id="3.5.4">
             <manifest-digest sha256new="LZSRRVBH5RPQBSE74T7PTEQLXBRVD6HKZMV5BRL4OW5JMWYASBFQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/164575850/download" size="134622"/>
         </implementation>
-        <implementation id="*-*-4.2" released="2025-05-05" version="4.2">
+        <implementation version="4.2" released="2025-05-05" id="4.2">
             <manifest-digest sha256new="ODMW6DV4E5ZCN3THAJ2BT3DVMFLVFEPJKLEVFBFOUVBJUYMQCQBQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/191307996/download" size="111548" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.2.1" released="2025-05-07" version="4.2.1">
+        <implementation version="4.2.1" released="2025-05-07" id="4.2.1">
             <manifest-digest sha256new="LCH2S7M2LB67PAJEXFVP6UZTB7YX5AKQT4ALY3E2MNXFO3NFP5PA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/191997797/download" size="111606" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.2.2" released="2025-05-12" version="4.2.2">
+        <implementation version="4.2.2" released="2025-05-12" id="4.2.2">
             <manifest-digest sha256new="G4SPKLVYT4RRFA77IJU7FMPIRC6DSLBK3P5P2NSNBVXGRFNZ2PCQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/193015399/download" size="111646" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.3" released="2025-06-16" version="4.3">
+        <implementation version="4.3" released="2025-06-16" id="4.3">
             <manifest-digest sha256new="JWQEN32OANFDIJG6YZTWVA6OG3PUESHHHHSMR3FQE2UNQUNXXIJA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/201985019/download" size="122955" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.3.1" released="2025-06-19" version="4.3.1">
+        <implementation version="4.3.1" released="2025-06-19" id="4.3.1">
             <manifest-digest sha256new="R2DW4IE6CEO3V57STF5CBFTGTH2CE442Z4WVBVTGFSDTAGCSA5KQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/202760884/download" size="123629" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.3.2" released="2025-07-07" version="4.3.2">
+        <implementation version="4.3.2" released="2025-07-07" id="4.3.2">
             <manifest-digest sha256new="OFSWZEU44KOJNNIVZXVZTPUX3EPW2C5C4HNBHGQS4YF4BF4RTYKQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/207836929/download" size="123735" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.3.3" released="2025-07-07" version="4.3.3">
+        <implementation version="4.3.3" released="2025-07-07" id="4.3.3">
             <manifest-digest sha256new="B52CDXHRAG63TPMZPUE4AL6KQGOQE67SA3K3TVFZRJJGRVCHHZIA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/207881582/download" size="123766" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.3.4" released="2025-07-16" version="4.3.4">
+        <implementation version="4.3.4" released="2025-07-16" id="4.3.4">
             <manifest-digest sha256new="WMHZVRIC6BBRTEJTDFMGDCFIILPF67XHJZKO6NWXTTJ3BQGTYCNQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/211685948/download" size="123964" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.3.5" released="2025-07-17" version="4.3.5">
+        <implementation version="4.3.5" released="2025-07-17" id="4.3.5">
             <manifest-digest sha256new="F3D6DZXTPZITRWSL4NE5HXBGNO6S5JPZDIGUQMPFDVUX42EJQLUA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/211875421/download" size="124221" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.3.6" released="2025-07-17" version="4.3.6">
+        <implementation version="4.3.6" released="2025-07-17" id="4.3.6">
             <manifest-digest sha256new="2HRGE5ZKFUYJN4S5DXQVPGNEMOHSOSD75FETFOTLE3NSARRSQNXQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/211930204/download" size="124263" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.4" released="2025-08-20" version="4.4">
+        <implementation version="4.4" released="2025-08-20" id="4.4">
             <manifest-digest sha256new="OF6SZMABKNS2WND7AZBXMCT7SCQOTGLFCNUBP2OBLV6KFG5ETPTA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/221860500/download" size="124901" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.4.1" released="2025-08-20" version="4.4.1">
+        <implementation version="4.4.1" released="2025-08-20" id="4.4.1">
             <manifest-digest sha256new="KXOWFNOIQ3UKUHUNSYLCBYGY5WNRD5JPDRP3SZOCOPZPZAGTQFRA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/221896268/download" size="124916" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.4.2" released="2025-08-21" version="4.4.2">
+        <implementation version="4.4.2" released="2025-08-21" id="4.4.2">
             <manifest-digest sha256new="AOWCHULSDR5PW2DXM6ODS2T665SH7CPDQFDB7T2FRRZMGDY6V64A"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/222111126/download" size="124992" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.4.3" released="2025-08-22" version="4.4.3">
+        <implementation version="4.4.3" released="2025-08-22" id="4.4.3">
             <manifest-digest sha256new="KDZDLXJAJQFVNJ4CRWZU5RXSNQOAQML3UWXDMOSY6OIXWSOV3ICA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/222438981/download" size="125031" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.4.4" released="2025-08-23" version="4.4.4">
+        <implementation version="4.4.4" released="2025-08-23" id="4.4.4">
             <manifest-digest sha256new="BXPDTBIB2AUYZJP2WKCIUX745U27T3EM5EF6UDIW5W27FAP26LJA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/222754618/download" size="125059" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.4.5" released="2025-08-25" version="4.4.5">
+        <implementation version="4.4.5" released="2025-08-25" id="4.4.5">
             <manifest-digest sha256new="Q7YIJBR3BP7MLKVDMSR7NJ5GC3UQM45JPMHZFY7HLZIBM5PHITXA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/223166456/download" size="125120" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.4.6" released="2025-08-28" version="4.4.6">
+        <implementation version="4.4.6" released="2025-08-28" id="4.4.6">
             <manifest-digest sha256new="S25QNUZHVCJ26K7FEUUAD5UEZAGQMX3LPVEDBO7ELAEVYVTEBLUA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/224101744/download" size="126383" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.4.7" released="2025-09-01" version="4.4.7">
+        <implementation version="4.4.7" released="2025-09-01" id="4.4.7">
             <manifest-digest sha256new="OG4FWMXYQG6YJWKYAEA5C5LIDAUF2T4DZEPZEFAJXXGEBWPJBU5Q"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/225000159/download" size="126435" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.5" released="2025-09-13" version="4.5">
+        <implementation version="4.5" released="2025-09-13" id="4.5">
             <manifest-digest sha256new="GUTP5BEMFHKNZREJVWWLPYCNIA34WVJX666OGKTPYTK7ENQAXKPA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/228533902/download" size="128034" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.5.1" released="2025-09-17" version="4.5.1">
+        <implementation version="4.5.1" released="2025-09-17" id="4.5.1">
             <manifest-digest sha256new="JOV6LRDMQ3CNEG5WYRV3OSVASSLDZ4VJ3GNMDQFWA6IBDR65IAIQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/229502449/download" size="128270" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.5.2" released="2025-09-21" version="4.5.2">
+        <implementation version="4.5.2" released="2025-09-21" id="4.5.2">
             <manifest-digest sha256new="3CHUOQLPMQN67G33UTLDGECUOMIXWS34ALUG3M2DBVRZPY5UNFNQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/230921117/download" size="128544" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.5.3" released="2025-09-21" version="4.5.3">
+        <implementation version="4.5.3" released="2025-09-21" id="4.5.3">
             <manifest-digest sha256new="ANHRGAJVFKPHHYY7WQXGWHM7I3XP7NPADPSTRC6K3J2ZJWDNSVPA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/230936267/download" size="128561" type="application/zip"/>
         </implementation>
-         <implementation id="*-*-4.5.4" released="2025-09-22" version="4.5.4">
+        <implementation version="4.5.4" released="2025-09-22" id="4.5.4">
             <manifest-digest sha256new="AD7MOGDER664ZSFNP6ZKJ6EBEEN6ZD34OC73CUJEY6WNWN5ICRXQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/231055130/download" size="128707" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.5.5" released="2025-09-26" version="4.5.5">
+        <implementation version="4.5.5" released="2025-09-26" id="4.5.5">
             <manifest-digest sha256new="4SWJQ7B7UKT7ARLW5LGQSBUFKZ2VYK7FMM3JOFMLIQC5HRRO5HEQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/232602907/download" size="128793" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.6" released="2025-09-28" version="4.6">
+        <implementation version="4.6" released="2025-09-28" id="4.6">
             <manifest-digest sha256new="WJPVFRSUOWQAN2DDSZSPVHJQNC3HF66H3WHJCPTXJJBDYHC362TA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/232917005/download" size="130150" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.6.1" released="2025-10-02" version="4.6.1">
+        <implementation version="4.6.1" released="2025-10-02" id="4.6.1">
             <manifest-digest sha256new="L4RUSBRZXBNPV4G7XBXU3V26AFQKSEE3NJ7WDM7T3BAY63F7IP3A"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/234280609/download" size="133158" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.6.2" released="2025-10-07" version="4.6.2">
+        <implementation version="4.6.2" released="2025-10-07" id="4.6.2">
             <manifest-digest sha256new="SCHDUCNCFFKAUUMYUM4X5P4EGG4ID3UXOWEO2QTTCEGGSVSQNTFA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/235258331/download" size="134467" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.6.3" released="2025-10-14" version="4.6.3">
+        <implementation version="4.6.3" released="2025-10-14" id="4.6.3">
             <manifest-digest sha256new="T5J6XHDKJNCHKOJCZXC5QSWNZTD3OTFICVDPH5HVWLI7Q5QUTGLQ"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/237598924/download" size="134506" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.6.4" released="2025-10-19" version="4.6.4">
+        <implementation version="4.6.4" released="2025-10-19" id="4.6.4">
             <manifest-digest sha256new="UVZMF35CQLIJ2S4VHQVM7NGKZVH22IDBE4BVPM7SDITO5A3LMRZA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/239027908/download" size="134650" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.6.5" released="2025-10-19" version="4.6.5">
+        <implementation version="4.6.5" released="2025-10-19" id="4.6.5">
             <manifest-digest sha256new="YRXWYJF5ENDWOKRYS5FN6D44JKCFGYIK2KVRUCZ6UCLQYDMJB63Q"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/239029887/download" size="134664" type="application/zip"/>
         </implementation>
-        <implementation id="*-*-4.6.6" released="2025-11-04" version="4.6.6">
+        <implementation version="4.6.6" released="2025-11-04" id="4.6.6">
             <manifest-digest sha256new="HJQKAHPGFYLKC57JK3SWTATDFBSYP7NLEUAYA5RFXHATYDZ5Q3PA"/>
             <archive href="https://gitlab.com/modding-openmw/ncgdmw-lua/-/package_files/243941746/download" size="140608" type="application/zip"/>
         </implementation>

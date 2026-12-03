@@ -1,140 +1,140 @@
-<?xml version="1.0" ?>
+<?xml version="1.0" encoding="UTF-8"?>
 <interface xmlns="http://zero-install.sourceforge.net/2004/injector/interface" uri="https://lepideble.github.io/packages/2-ship-2-harkinian.xml">
     <name>2 Ship 2 Harkinian</name>
     <summary>port of the 2000 Nintendo 64 video game The Legend of Zelda: Majora's Mask</summary>
     <icon href="../icons/2-ship-2-harkinian.png" type="image/png"/>
     <group arch="Linux-x86_64">
         <command name="run" path="2ship.appimage"/>
-        <implementation id="Linux-x86_64-1.1.2" released="2024-12-20" version="1.1.2">
-            <manifest-digest sha256new="ZKRSDZEBTIXOZ2FG56NPSWZ4JD7CB4OW5AAQ65BKMD4EX64AHYJQ"/>
-            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.1.2/2Ship-Satoko-Charlie-Linux.zip" size="10713498"/>
-        </implementation>
-        <implementation id="Linux-x86_64-1.1.1" released="2024-11-14" version="1.1.1">
-            <manifest-digest sha256new="QNV7BGQGZW6OUGZZAV4GVBJA4BKG5K5WTTB27BTE6PETKXKI4B3Q"/>
-            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.1.1/2Ship-Satoko-Bravo-Linux.zip" size="10709437"/>
-        </implementation>
-        <implementation id="Linux-x86_64-1.1.0" released="2024-11-10" version="1.1.0">
-            <manifest-digest sha256new="5SOCOSLZDTUCL7ZWFR5ETGK5HTHGJ26NCIFTJ4TINOR3DQGGK6BQ"/>
-            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.1.0/2Ship-Satoko-Alfa-Linux.zip" size="10708358"/>
-        </implementation>
-        <implementation id="Linux-x86_64-1.0.2" released="2024-07-11" version="1.0.2">
-            <manifest-digest sha256new="I5V4QGXVFRIXVRDMCIQKZKEYLDVU7SIDZUTGHCXVMGRCV3XG6EGA"/>
-            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.0.2/2Ship-Rika-Charlie-Linux.zip" size="10198424"/>
-        </implementation>
-        <implementation id="Linux-x86_64-1.0.1" released="2024-06-01" version="1.0.1">
-            <manifest-digest sha256new="WDLV3GQ4FZSMLYJZ6CIYDF36EFSAIBWS4QM7H27FDGIKQCWKVJ5Q"/>
-            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.0.1/2Ship-Rika-Bravo-Linux.zip" size="10188614"/>
-        </implementation>
-        <implementation id="Linux-x86_64-1.0.0" released="2024-05-27" version="1.0.0">
+        <implementation version="1.0.0" released="2024-05-27" id="1.0.0-Linux-x86_64">
             <manifest-digest sha256new="7PBMAM7TIKXKEMZOVK5TESPHW53KCUE2AEMZAXAWASURQFIFZ6IA"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.0.0/2Ship-Rika-Alfa-Linux.zip" size="9736781"/>
         </implementation>
-        <implementation id="Linux-x86_64-2.0.0" released="2025-07-22" version="2.0.0">
+        <implementation version="1.0.1" released="2024-06-01" id="1.0.1-Linux-x86_64">
+            <manifest-digest sha256new="WDLV3GQ4FZSMLYJZ6CIYDF36EFSAIBWS4QM7H27FDGIKQCWKVJ5Q"/>
+            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.0.1/2Ship-Rika-Bravo-Linux.zip" size="10188614"/>
+        </implementation>
+        <implementation version="1.0.2" released="2024-07-11" id="1.0.2-Linux-x86_64">
+            <manifest-digest sha256new="I5V4QGXVFRIXVRDMCIQKZKEYLDVU7SIDZUTGHCXVMGRCV3XG6EGA"/>
+            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.0.2/2Ship-Rika-Charlie-Linux.zip" size="10198424"/>
+        </implementation>
+        <implementation version="1.1.0" released="2024-11-10" id="1.1.0-Linux-x86_64">
+            <manifest-digest sha256new="5SOCOSLZDTUCL7ZWFR5ETGK5HTHGJ26NCIFTJ4TINOR3DQGGK6BQ"/>
+            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.1.0/2Ship-Satoko-Alfa-Linux.zip" size="10708358"/>
+        </implementation>
+        <implementation version="1.1.1" released="2024-11-14" id="1.1.1-Linux-x86_64">
+            <manifest-digest sha256new="QNV7BGQGZW6OUGZZAV4GVBJA4BKG5K5WTTB27BTE6PETKXKI4B3Q"/>
+            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.1.1/2Ship-Satoko-Bravo-Linux.zip" size="10709437"/>
+        </implementation>
+        <implementation version="1.1.2" released="2024-12-20" id="1.1.2-Linux-x86_64">
+            <manifest-digest sha256new="ZKRSDZEBTIXOZ2FG56NPSWZ4JD7CB4OW5AAQ65BKMD4EX64AHYJQ"/>
+            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.1.2/2Ship-Satoko-Charlie-Linux.zip" size="10713498"/>
+        </implementation>
+        <implementation version="2.0.0" released="2025-07-22" id="2.0.0-Linux-x86_64">
             <manifest-digest sha256new="HCN4V2MEQG2URVAW6YMQX4TJJBFFAHR2LT4IVMYJW3HEZ4T4VYPQ"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/2.0.0/2Ship-Rena-Alfa-Linux.zip" size="17585356" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-2.0.1" released="2025-09-01" version="2.0.1">
+        <implementation version="2.0.1" released="2025-09-01" id="2.0.1-Linux-x86_64">
             <manifest-digest sha256new="KTOUQDOA3KEZ6RDXDB2HOSTXKVDOSS5NAV4OVA55OXKXGENUBGYA"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/2.0.1/2Ship-Rena-Bravo-Linux.zip" size="17589964" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.0.0" released="2025-10-30" version="3.0.0">
+        <implementation version="3.0.0" released="2025-10-30" id="3.0.0-Linux-x86_64">
             <manifest-digest sha256new="WKMIUVREHH7VZOXIWO7FTLUL7X7JQY6SZTXKFYP7GWYHS5XQXMLA"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/3.0.0/2Ship-Mion-Alfa-Linux.zip" size="18434882" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.0.1" released="2025-11-04" version="3.0.1">
+        <implementation version="3.0.1" released="2025-11-04" id="3.0.1-Linux-x86_64">
             <manifest-digest sha256new="2BQUTCPO4PTLRAP2TKIKQIIRIR32RDW4REYSZHB5SGJQ3QLSQL2Q"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/3.0.1/2Ship-Mion-Bravo-Linux.zip" size="18442259" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-3.0.2" released="2026-01-05" version="3.0.2">
+        <implementation version="3.0.2" released="2026-01-05" id="3.0.2-Linux-x86_64">
             <manifest-digest sha256new="GM2KT42QQUZPSX766NOMEP2T5QMBERCC5SXQX22RYP7UHJTC2SCQ"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/3.0.2/2Ship-Mion-Charlie-Linux.zip" size="18435111" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-4.0.0" released="2026-01-30" version="4.0.0">
+        <implementation version="4.0.0" released="2026-01-30" id="4.0.0-Linux-x86_64">
             <manifest-digest sha256new="HPB6PQEVCRPJL6ZDSK76CPW2V4PTBDIMLSW64YDGCYQAMPTTERPA"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/4.0.0/2Ship-Keiichi-Alfa-Linux.zip" size="21142676" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-4.0.1" released="2026-02-27" version="4.0.1">
+        <implementation version="4.0.1" released="2026-02-27" id="4.0.1-Linux-x86_64">
             <manifest-digest sha256new="AHBOYHZGGW5RG2RI2GOAWO775L5WWRANENCBGWQCNIXYMBXFWM3A"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/4.0.1/2Ship-Keiichi-Bravo-Linux.zip" size="21141273" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-4.0.2" released="2026-03-02" version="4.0.2">
+        <implementation version="4.0.2" released="2026-03-02" id="4.0.2-Linux-x86_64">
             <manifest-digest sha256new="6Y2IDGAYVFCOVXK5W4CHS73RVU47AGXM443QMPDKKXBCSFG52OJQ"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/4.0.2/2Ship-Keiichi-Charlie-Linux.zip" size="21142077" type="application/zip"/>
         </implementation>
-      <implementation id="Linux-x86_64-5.0.0" released="2026-08-11" version="5.0.0">
+        <implementation version="5.0.0" released="2026-08-11" id="5.0.0-Linux-x86_64">
             <manifest-digest sha256new="2IIJUTE6GFT4AF3AQGBVXNEIHDELBEJRBGBYNR5JBHHXX3ZK6E2A"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/5.0.0/2Ship-Battler-Alfa-Linux.zip" size="16246727" type="application/zip"/>
         </implementation>
-      <implementation id="Linux-x86_64-5.0.1" released="2026-08-25" version="5.0.1">
+        <implementation version="5.0.1" released="2026-08-25" stability="stable" id="5.0.1-Linux-x86_64">
             <manifest-digest sha256new="QDVRJ3T4FY47AETXOGPV5TGQBS45ZB7KVWFMWCV2G5F67CRBKPCQ"/>
-            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/5.0.1/2Ship-Battler-Bravo-Linux.zip" size="16262941" type="application/zip"/>
+            <archive href="https://github.com/2ship2harkinian/2ship2harkinian/releases/download/5.0.1/2Ship-Battler-Bravo-Linux.zip" size="16262941"/>
         </implementation>
     </group>
     <group arch="Windows-x86_64">
         <command name="run" path="2ship.exe"/>
-        <implementation id="Windows-x86_64-1.1.2" released="2024-12-20" version="1.1.2">
-            <manifest-digest sha256new="H7TAFS3NLYCL5HAW7UL444AIGR2KKTLN7N6QJCTIZ4JO25SUWQ5Q"/>
-            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.1.2/2Ship-Satoko-Charlie-Win64.zip" size="29964709"/>
-        </implementation>
-        <implementation id="Windows-x86_64-1.1.1" released="2024-11-14" version="1.1.1">
-            <manifest-digest sha256new="ZSMTOR6IIVL2MX7AK7FMBWEUEXGTCJ7PR6ORQKZFFJPXRJPZ7KTA"/>
-            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.1.1/2Ship-Satoko-Bravo-Win64.zip" size="29463397"/>
-        </implementation>
-        <implementation id="Windows-x86_64-1.1.0" released="2024-11-10" version="1.1.0">
-            <manifest-digest sha256new="F46O3CYS2VM6SB7F6WS6N5TFJJLBPYFA3HDBEWW44R7NIVGHMEAA"/>
-            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.1.0/2Ship-Satoko-Alfa-Win64.zip" size="33870688"/>
-        </implementation>
-        <implementation id="Windows-x86_64-1.0.2" released="2024-07-11" version="1.0.2">
-            <manifest-digest sha256new="X5PVOESGSFMNFUZEKRXFAXS6SKNFGOMLWOOKAX7MYWGU2ZUZX7OA"/>
-            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.0.2/2Ship-Rika-Charlie-Win64.zip" size="26899784"/>
-        </implementation>
-        <implementation id="Windows-x86_64-1.0.1" released="2024-06-01" version="1.0.1">
-            <manifest-digest sha256new="A6AUWP7JT2TKEUDWBSS2Q3NFZQCMEFA32JFLWGW5JCKUBVZTBRNQ"/>
-            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.0.1/2Ship-Rika-Bravo-Win64.zip" size="26605951"/>
-        </implementation>
-        <implementation id="Windows-x86_64-1.0.0" released="2024-05-27" version="1.0.0">
+        <implementation version="1.0.0" released="2024-05-27" id="1.0.0-Windows-x86_64">
             <manifest-digest sha256new="ZJESVCEQSHLELGKMIFF757S2WT5SY7OASOYE6DOXMLZMUGLPGZEA"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.0.0/2Ship-Rika-Alfa-Win64.zip" size="25324343"/>
         </implementation>
-        <implementation id="Windows-x86_64-2.0.0" released="2025-07-22" version="2.0.0">
+        <implementation version="1.0.1" released="2024-06-01" id="1.0.1-Windows-x86_64">
+            <manifest-digest sha256new="A6AUWP7JT2TKEUDWBSS2Q3NFZQCMEFA32JFLWGW5JCKUBVZTBRNQ"/>
+            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.0.1/2Ship-Rika-Bravo-Win64.zip" size="26605951"/>
+        </implementation>
+        <implementation version="1.0.2" released="2024-07-11" id="1.0.2-Windows-x86_64">
+            <manifest-digest sha256new="X5PVOESGSFMNFUZEKRXFAXS6SKNFGOMLWOOKAX7MYWGU2ZUZX7OA"/>
+            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.0.2/2Ship-Rika-Charlie-Win64.zip" size="26899784"/>
+        </implementation>
+        <implementation version="1.1.0" released="2024-11-10" id="1.1.0-Windows-x86_64">
+            <manifest-digest sha256new="F46O3CYS2VM6SB7F6WS6N5TFJJLBPYFA3HDBEWW44R7NIVGHMEAA"/>
+            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.1.0/2Ship-Satoko-Alfa-Win64.zip" size="33870688"/>
+        </implementation>
+        <implementation version="1.1.1" released="2024-11-14" id="1.1.1-Windows-x86_64">
+            <manifest-digest sha256new="ZSMTOR6IIVL2MX7AK7FMBWEUEXGTCJ7PR6ORQKZFFJPXRJPZ7KTA"/>
+            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.1.1/2Ship-Satoko-Bravo-Win64.zip" size="29463397"/>
+        </implementation>
+        <implementation version="1.1.2" released="2024-12-20" id="1.1.2-Windows-x86_64">
+            <manifest-digest sha256new="H7TAFS3NLYCL5HAW7UL444AIGR2KKTLN7N6QJCTIZ4JO25SUWQ5Q"/>
+            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/1.1.2/2Ship-Satoko-Charlie-Win64.zip" size="29964709"/>
+        </implementation>
+        <implementation version="2.0.0" released="2025-07-22" id="2.0.0-Windows-x86_64">
             <manifest-digest sha256new="AWBNEY3X64IEPQXY7UH2VJS5ZO3WWTMZS34YOGIBOT5QQAQY3RKQ"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/2.0.0/2Ship-Rena-Alfa-Win64.zip" size="50062206" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-2.0.1" released="2025-09-01" version="2.0.1">
+        <implementation version="2.0.1" released="2025-09-01" id="2.0.1-Windows-x86_64">
             <manifest-digest sha256new="GPTB7AD4WFGFUQFUSGCG2ULN4UA54QBGXD7LW7SACSHPPZ4Q3JOA"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/2.0.1/2Ship-Rena-Bravo-Win64.zip" size="50037198" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-3.0.0" released="2025-10-30" version="3.0.0">
+        <implementation version="3.0.0" released="2025-10-30" id="3.0.0-Windows-x86_64">
             <manifest-digest sha256new="7SZOF4RCKZNVWYA7LZ63KBBATELWDRWKWZO56M6N6CWIQKJPF36Q"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/3.0.0/2Ship-Mion-Alfa-Win64.zip" size="51764576" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-3.0.1" released="2025-11-04" version="3.0.1">
+        <implementation version="3.0.1" released="2025-11-04" id="3.0.1-Windows-x86_64">
             <manifest-digest sha256new="E43JPGBNDLGBMFF6WYKZGUFXSUXM4AHCIDL5FGN6G4YCZNHNYAZA"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/3.0.1/2Ship-Mion-Bravo-Win64.zip" size="52336553" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-3.0.2" released="2026-01-05" version="3.0.2">
+        <implementation version="3.0.2" released="2026-01-05" id="3.0.2-Windows-x86_64">
             <manifest-digest sha256new="FIKZV6JCO7W6WRZTNO3YGZLTWVTR7Q5KP3IAVUECONQLH2EAM2HA"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/3.0.2/2Ship-Mion-Charlie-Win64.zip" size="52735307" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-4.0.0" released="2026-01-30" version="4.0.0">
+        <implementation version="4.0.0" released="2026-01-30" id="4.0.0-Windows-x86_64">
             <manifest-digest sha256new="ZEVNTGJRPGMOUM73PSU7MBQ3XCWTNTH4M6Z5VTRJ3PLD6DMS7EGQ"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/4.0.0/2Ship-Keiichi-Alfa-Win64.zip" size="49773009" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-4.0.1" released="2026-02-27" version="4.0.1">
+        <implementation version="4.0.1" released="2026-02-27" id="4.0.1-Windows-x86_64">
             <manifest-digest sha256new="D2VOXO5ZYJJQVSRLCBY4ERQUBCPHT2J7DH4YTV4EA7RXCAMFEQSA"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/4.0.1/2Ship-Keiichi-Bravo-Win64.zip" size="49983577" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-4.0.2" released="2026-03-02" version="4.0.2">
+        <implementation version="4.0.2" released="2026-03-02" id="4.0.2-Windows-x86_64">
             <manifest-digest sha256new="K2NZYZIETXZGTGSQYHNBXDIMZFSOPKADB2LUS27FH6TEZHJNKUEQ"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/4.0.2/2Ship-Keiichi-Charlie-Win64.zip" size="49658653" type="application/zip"/>
         </implementation>
-      <implementation id="Windows-x86_64-5.0.0" released="2026-08-11" version="5.0.0">
+        <implementation version="5.0.0" released="2026-08-11" id="5.0.0-Windows-x86_64">
             <manifest-digest sha256new="W2RBKTN27UAOZXTEMPGPMEH5PYJE2DCXXJHABDRXKLFVC54BWPKA"/>
             <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/5.0.0/2Ship-Battler-Alfa-Win64.zip" size="44981820" type="application/zip"/>
         </implementation>
-      <implementation id="Windows-x86_64-5.0.1" released="2026-08-25" version="5.0.1">
+        <implementation version="5.0.1" released="2026-08-25" stability="stable" id="5.0.1-Windows-x86_64">
             <manifest-digest sha256new="QX6JF35UDOUUV5TJEPZJBI2RSX7VYNWUELN5JT4RDTGADG2WW5WA"/>
-            <archive href="https://github.com/HarbourMasters/2ship2harkinian/releases/download/5.0.1/2Ship-Battler-Bravo-Win64.zip" size="44976935" type="application/zip"/>
+            <archive href="https://github.com/2ship2harkinian/2ship2harkinian/releases/download/5.0.1/2Ship-Battler-Bravo-Win64.zip" size="44976935"/>
         </implementation>
     </group>
 </interface>

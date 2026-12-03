@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <interface xmlns="http://zero-install.sourceforge.net/2004/injector/interface" uri="https://lepideble.github.io/packages/ship-of-harkinian.xml">
     <name>Ship of Harkinian</name>
     <summary>port of the 1998 Nintendo 64 video game The Legend of Zelda: Ocarina of Time</summary>
@@ -6,126 +6,126 @@
     <icon href="../icons/ship-of-harkinian.png" type="image/png"/>
     <group arch="Linux-x86_64">
         <command name="run" path="soh.appimage"/>
-        <implementation id="Linux-x86_64-9.0.0" released="2025-04-02" version="9.0.0">
+        <implementation version="9.0.0" released="2025-04-02" id="Linux-x86_64-9.0.0">
             <manifest-digest sha256new="X5W476GS7OQ7D7T66SKUUAU5KYEANZCKRS47A2ICY5P2U4BDXSGQ"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.0.0/SoH-Blair-Alfa-Linux.zip" size="18701096"/>
         </implementation>
-        <implementation id="Linux-x86_64-9.0.1" released="2025-04-09" version="9.0.1">
+        <implementation version="9.0.1" released="2025-04-09" id="Linux-x86_64-9.0.1">
             <manifest-digest sha256new="KLTSPTZBEYQLCR73J4CNX4ORTYSOPQB7FZYE33QEZVPLOFQBLLVQ"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.0.1/SoH-Blair-Bravo-Linux.zip" size="18712433"/>
         </implementation>
-        <implementation id="Linux-x86_64-9.0.2" released="2025-04-15" version="9.0.2">
+        <implementation version="9.0.2" released="2025-04-15" id="Linux-x86_64-9.0.2">
             <manifest-digest sha256new="P72CL74AURE4L7QMKTRVMBJDCJLJRYNZ4LZSAL6UXVH32WVYKA6Q"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.0.2/SoH-Blair-Charlie-Linux.zip" size="18786572"/>
         </implementation>
-        <implementation id="Linux-x86_64-9.0.3" released="2025-07-22" version="9.0.3">
+        <implementation version="9.0.3" released="2025-07-22" id="Linux-x86_64-9.0.3">
             <manifest-digest sha256new="XGIRVMAHUFWE3RGQLFK5PGITZEI6Y3YVNBXFHCCLM3V2DRK72E3Q"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.0.3/SoH-Blair-Delta-Linux.zip" size="18800249" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-9.0.4" released="2025-07-22" version="9.0.4">
+        <implementation version="9.0.4" released="2025-07-22" id="Linux-x86_64-9.0.4">
             <manifest-digest sha256new="CVM33WYPYFBOVH6QT3N356Z7EFUCQG4ZFVW6PKZG6XA7HPOTXJVA"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.0.4/SoH-Blair-Echo-Linux.zip" size="18797946" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-9.0.5" released="2025-07-24" version="9.0.5">
+        <implementation version="9.0.5" released="2025-07-24" id="Linux-x86_64-9.0.5">
             <manifest-digest sha256new="C7EYNE4PDWZ54COC5VNBYHVD2BTCVV5MJCYUPW6Y2TP4WGOIFYTQ"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.0.5/SoH-Blair-Foxtrot-Linux.zip" size="18812864" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-9.1.0" released="2025-10-22" version="9.1.0">
+        <implementation version="9.1.0" released="2025-10-22" id="Linux-x86_64-9.1.0">
             <manifest-digest sha256new="TBS6KAWBA457VTEAHPDWF4DOMU3IHU3XVRW42Z5NJQ24M4ELXH2A"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.1.0/SoH-Copper-Alfa-Linux.zip" size="20519928" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-9.1.1" released="2025-11-05" version="9.1.1">
+        <implementation version="9.1.1" released="2025-11-05" id="Linux-x86_64-9.1.1">
             <manifest-digest sha256new="767NTIXBSKWD7YHS23OOMS5C5XZZUMVGC6JM2V5GVSX2RG23Q27Q"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.1.1/SoH-Copper-Bravo-Linux.zip" size="20589941" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-9.1.2" released="2026-01-19" version="9.1.2">
+        <implementation version="9.1.2" released="2026-01-19" id="Linux-x86_64-9.1.2">
             <manifest-digest sha256new="RWOG53YY2FKIWIOLDAVHX2DS4OKUFRUCQ4C4MLYF3DFDDRCL2EOQ"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.1.2/SoH-Copper-Charlie-Linux.zip" size="20757455" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-9.2.0" released="2026-03-22" version="9.2.0">
+        <implementation version="9.2.0" released="2026-03-22" id="Linux-x86_64-9.2.0">
             <manifest-digest sha256new="Y2OCMEJ4PQXLNBXOQ5ZHJUFWISZSBBZPVFNBNUQJ3RQ54XVIQAAQ"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.2.0/SoH-Ackbar-Alpha-Linux.zip" size="28340456" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-9.2.1" released="2026-03-28" version="9.2.1">
+        <implementation version="9.2.1" released="2026-03-28" id="Linux-x86_64-9.2.1">
             <manifest-digest sha256new="GHNVRR4Y74NAHCRYN7MDRK2LLSWW56XJXFTXHOH2Y4V47A5I445A"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.2.1/SoH-Ackbar-Bravo-Linux.zip" size="28315614" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-9.2.2" released="2026-04-14" version="9.2.2">
+        <implementation version="9.2.2" released="2026-04-14" id="Linux-x86_64-9.2.2">
             <manifest-digest sha256new="AIF6EWA4U3BNTT6CVAKGIPHDUP56DPFHNHJARX445Z56KMXBFKSQ"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.2.2/SoH-Ackbar-Charlie-Linux.zip" size="28309388" type="application/zip"/>
         </implementation>
-        <implementation id="Linux-x86_64-9.2.3" released="2026-04-14" version="9.2.3">
+        <implementation version="9.2.3" released="2026-04-14" id="Linux-x86_64-9.2.3">
             <manifest-digest sha256new="NHVPDR4Y4QOIEPDFI6NE725EDABEDHURPEAGWCOYSVKCTWOIVC7A"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.2.3/SoH-Ackbar-Delta-Linux.zip" size="28310917" type="application/zip"/>
         </implementation>
-        <implementation id="9.3.0-Linux-x86_64" released="2026-10-06" version="9.3.0">
+        <implementation version="9.3.0" released="2026-10-06" id="9.3.0-Linux-x86_64">
             <manifest-digest sha256new="LC3V3PUQXTZHC2SATMJRQNGFH3VXICHTC4POP2HAMKN6BJPLA4WQ"/>
             <file href="https://github.com/HarbourMasters/Shipwright/releases/download/9.3.0/SoH-Dewey-Alpha.appimage" size="32113856" dest="soh.appimage" executable="true"/>
         </implementation>
-        <implementation id="9.3.1-Linux-x86_64" released="2026-10-18" version="9.3.1">
+        <implementation version="9.3.1" released="2026-10-18" stability="stable" id="9.3.1-Linux-x86_64">
             <manifest-digest sha256new="DYLAQ5W6IBV4NH2P6ADX5AGMHBBUDB7LPKBOYXGI2DQMS6IXXO2A"/>
             <file href="https://github.com/HarbourMasters/Shipwright/releases/download/9.3.1/SoH-Dewey-Bravo.appimage" size="32113856" dest="soh.appimage" executable="true"/>
         </implementation>
     </group>
     <group arch="Windows-x86_64">
         <command name="run" path="soh.exe"/>
-        <implementation id="Windows-x86_64-9.0.0" released="2025-04-02" version="9.0.0">
+        <implementation version="9.0.0" released="2025-04-02" id="Windows-x86_64-9.0.0">
             <manifest-digest sha256new="6EUMHVNNF4FXZGVO3CPNPRPDIYGK5Y7Y7PT2EEHNEBY4YPTGRZ7A"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.0.0/SoH-Blair-Alfa-Win64.zip" size="57225896"/>
         </implementation>
-        <implementation id="Windows-x86_64-9.0.1" released="2025-04-09" version="9.0.1">
+        <implementation version="9.0.1" released="2025-04-09" id="Windows-x86_64-9.0.1">
             <manifest-digest sha256new="RXCNK2UK4WVPHFRSBXTHCNUJUEAXVCSVREWRY42B3KMMLZXYFCZA"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.0.1/SoH-Blair-Bravo-Win64.zip" size="56782717"/>
         </implementation>
-        <implementation id="Windows-x86_64-9.0.2" released="2025-04-15" version="9.0.2">
+        <implementation version="9.0.2" released="2025-04-15" id="Windows-x86_64-9.0.2">
             <manifest-digest sha256new="OWHJSEEHAORNEKR5Y6ZNC5E5JNNGXS2NNNNFUYXBKT5BYZTSGQUA"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.0.2/SoH-Blair-Charlie-Win64.zip" size="57146190"/>
         </implementation>
-        <implementation id="Windows-x86_64-9.0.3" released="2025-07-22" version="9.0.3">
+        <implementation version="9.0.3" released="2025-07-22" id="Windows-x86_64-9.0.3">
             <manifest-digest sha256new="DPV5EHPD4OM4FCJAL6Q66JL6JKK3RNVR7CO45DKQRXUD5MEVQEUA"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.0.3/SoH-Blair-Delta-Win64.zip" size="57118522" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-9.0.4" released="2025-07-22" version="9.0.4">
+        <implementation version="9.0.4" released="2025-07-22" id="Windows-x86_64-9.0.4">
             <manifest-digest sha256new="U5EPP7QAOVDXMSVDKX24P524QMKNLNUPGBUKISY3XEYQ6BGZEOUA"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.0.4/SoH-Blair-Echo-Win64.zip" size="57167163" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-9.0.5" released="2025-07-24" version="9.0.5">
+        <implementation version="9.0.5" released="2025-07-24" id="Windows-x86_64-9.0.5">
             <manifest-digest sha256new="P6TVIDHNRD5S45TR6MOXZX2XWXI5JXQYLGXVD5XIZUWVFAJIKL6A"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.0.5/SoH-Blair-Foxtrot-Win64.zip" size="56717492" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-9.1.0" released="2025-10-22" version="9.1.0">
+        <implementation version="9.1.0" released="2025-10-22" id="Windows-x86_64-9.1.0">
             <manifest-digest sha256new="LLPMZPB57JQCNNCKFZOFQMVNQ4JZWT6AD4ZRR7A4GVNOX6FCWPTQ"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.1.0/SoH-Copper-Alfa-Win64.zip" size="59498423" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-9.1.1" released="2025-11-05" version="9.1.1">
+        <implementation version="9.1.1" released="2025-11-05" id="Windows-x86_64-9.1.1">
             <manifest-digest sha256new="MX6T7GSTUQCRHED4JSYZ2VALZKXHOZWQUKSRDO6EN5LVGVHUU34A"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.1.1/SoH-Copper-Bravo-Win64.zip" size="59487012" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-9.1.2" released="2026-01-19" version="9.1.2">
+        <implementation version="9.1.2" released="2026-01-19" id="Windows-x86_64-9.1.2">
             <manifest-digest sha256new="SPBIXVXTHXWBNQHZJK5GDFWNVUSFO3IYHTDIFLYB7DUR4NABHXUQ"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.1.2/SoH-Copper-Charlie-Win64.zip" size="59851222" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-9.2.0" released="2026-03-22" version="9.2.0">
+        <implementation version="9.2.0" released="2026-03-22" id="Windows-x86_64-9.2.0">
             <manifest-digest sha256new="Q3HOBR344ND4XEDV24L5QY5VKFEQBHFGLR5CLV5OYQV4IPV5EFKA"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.2.0/SoH-Ackbar-Alpha-Win64.zip" size="71539908" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-9.2.1" released="2026-03-28" version="9.2.1">
+        <implementation version="9.2.1" released="2026-03-28" id="Windows-x86_64-9.2.1">
             <manifest-digest sha256new="H6FZTVKSS6QEOAFL5FZXXLKQWSNLXRVSYSLGCVFDPMO2WQZIO7NQ"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.2.1/SoH-Ackbar-Bravo-Win64.zip" size="71612991" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-9.2.2" released="2026-04-14" version="9.2.2">
+        <implementation version="9.2.2" released="2026-04-14" id="Windows-x86_64-9.2.2">
             <manifest-digest sha256new="DZJFSPKGF5SD4X3XTMS45MTWCO67QJWXSWBIPCYB2LEPIEQ5HMSA"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.2.2/SoH-Ackbar-Charlie-Win64.zip" size="71749718" type="application/zip"/>
         </implementation>
-        <implementation id="Windows-x86_64-9.2.3" released="2026-04-14" version="9.2.3">
+        <implementation version="9.2.3" released="2026-04-14" id="Windows-x86_64-9.2.3">
             <manifest-digest sha256new="TDSRSOFBW5UZ4NZZB7COIF5IIUFOZQGIX3V5NY4TLEGEXFQ6LHMQ"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.2.3/SoH-Ackbar-Delta-Win64.zip" size="71894139" type="application/zip"/>
         </implementation>
-        <implementation id="9.3.0-Windows-x86_64" released="2026-10-06" version="9.3.0">
+        <implementation version="9.3.0" released="2026-10-06" id="9.3.0-Windows-x86_64">
             <manifest-digest sha256new="LIUCPJS2I6O4CNP7QNCSYAGWHHJFT3AU56KS6L5XPUAWUMFEHX2A"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.3.0/SoH-Dewey-Alpha-Win64.zip" size="72814046"/>
         </implementation>
-        <implementation id="9.3.1-Windows-x86_64" released="2026-10-18" version="9.3.1">
+        <implementation version="9.3.1" released="2026-10-18" stability="stable" id="9.3.1-Windows-x86_64">
             <manifest-digest sha256new="UPZ4VAUKHHGTMJY4FZ3G466TDGEG6BLN6T56BTIDCCDT4BOD2ODA"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.3.1/SoH-Dewey-Bravo-Win64.zip" size="72980600"/>
         </implementation>

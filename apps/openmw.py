@@ -1,7 +1,9 @@
-import json, posixpath, re
-from urllib import request
+import collections, posixpath, re, urllib
 
-from lib import app, feed
+from lib.model import Archive, Command, Stability
+from lib.provider import github
+from lib.updater import Updater
+
 
 def get_version_from_release(release):
     version = release['tag_name'].removeprefix('openmw-')
@@ -13,46 +15,46 @@ def get_version_from_release(release):
 
     return version
 
+
 def get_extract_from_archive_url(archive_url):
-    extract = posixpath.basename(archive_url).removesuffix('.tar.gz')
+    basename = posixpath.basename(urllib.parse.urlsplit(archive_url).path)
 
-    if extract == 'openmw-0.49.0-Linux-64BitRC2':
-        extract = 'openmw-0.49.0-Linux-64BitRC2-qt6'
+    if basename == 'openmw-0.49.0-Linux-64BitRC2.tar.gz':
+        return 'openmw-0.49.0-Linux-64BitRC2-qt6'
 
-    return extract
+    if basename == 'OpenMW-0.52.0-RC1-Linux-x86_64.tar.xz':
+        return None
+
+    if basename == 'OpenMW-0.52.0-RC2-Linux-x86_64.tar.xz':
+        return None
+
+    return basename.removesuffix('.tar.gz')
     
 
-class OpenMW(app.App):
-    name = 'OpenMW'
-    summary = 'open-source open-world RPG game engine that supports playing Morrowind'
+class OpenMWUpdater(Updater):
+    def get_implementations(self) -> collections.abc.Iterable[dict]:
+        for release in reversed(github.get_releases('OpenMW/openmw')):
+            asset = next((asset for asset in release['assets'] if '-Linux-' in asset['name'] and '-debug' not in asset['name']), None)
 
-    def versions(self):
-        releases = json.loads(request.urlopen(request.Request('https://api.github.com/repos/OpenMW/openmw/releases')).read())
+            if asset is None:
+                continue
 
-        return [{
-            'version': get_version_from_release(release),
-            'released': release['published_at'][0:10],
-            'stability': 'testing' if release['prerelease'] else 'stable',
-            'files': {
-                'Linux-x86_64': next((asset['browser_download_url'] for asset in release['assets'] if '-Linux-' in asset['name'] and '-debug' not in asset['name']), None),
-            },
-        } for release in releases]
+            yield {
+                'archive': [Archive(href=asset['browser_download_url'], extract=get_extract_from_archive_url(asset['browser_download_url']), size=asset['size'])],
+                'command': [
+                    Command(name='run', path='openmw'),
+                    Command(name='cs', path='openmw-cs'),
+                    Command(name='launcher', path='openmw-launcher'),
+                ],
+                'machine': 'x86_64',
+                'os': 'Linux',
+                'released': release['published_at'][0:10],
+                'stability': Stability.TESTING if release['prerelease'] else Stability.STABLE,
+                'version': get_version_from_release(release),
+            }
 
-    @property
-    def archs(self):
-        yield 'Linux-x86_64'
 
-    def commands(self, arch):
-        if arch == 'Linux-x86_64':
-            yield feed.Command(name='run', path='openmw')
-            yield feed.Command(name='cs', path='openmw-cs')
-            yield feed.Command(name='launcher', path='openmw-launcher')
+if __name__ == '__main__':
+    from lib.util import run
 
-    def archive(self, arch, version):
-        if version['files'][arch] is None:
-            return None
-
-        return version['files'][arch], get_extract_from_archive_url(version['files'][arch])
-
-if __name__ == "__main__":
-    OpenMW().update()
+    run(OpenMWUpdater, 'openmw')

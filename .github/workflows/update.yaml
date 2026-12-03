@@ -8,35 +8,43 @@ permissions:
   pull-requests: write
 jobs:
   run:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Install 0install
-        run: |
-          sudo apt-get update 
-          sudo apt-get install 0install
+        run: sudo apt-get update && sudo apt-get install 0install
+      - name: Install poetry
+        run: pipx install poetry
       - name: Checkout
         uses: actions/checkout@v6.0.2
         with:
           submodules: true
+      - name: Setup python
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '>=3.13'
+          cache: 'poetry'
+      - name: Install dependencies
+        run: poetry install
       - name: Run update
-        run: ./bin/update.sh "${{ matrix.app }}"
+        run: ./scripts/update.sh "${{ matrix.feed }}"
       - name: Create pull request
         uses: peter-evans/create-pull-request@v8.1.1
         with:
-          commit-message: Update ${{ matrix.app }}
-          body: Update ${{ matrix.app }}
+          commit-message: Update ${{ matrix.feed }}
+          body: Update ${{ matrix.feed }}
           author: github-actions <41898282+github-actions[bot]@users.noreply.github.com>
-          branch: update/${{ matrix.app }}.xml
-          title: Update ${{ matrix.app }}
+          branch: update/${{ matrix.feed }}.xml
+          title: Update ${{ matrix.feed }}
     strategy:
       fail-fast: false
       matrix:
-        app:
+        feed:
           - 2-ship-2-harkinian
           - ap-proxy
           - ap-sudoku
           - archipelago
           - archipelago-retro-arch-client
+          - bizhawk
           - dusklight
           - openmw
           - openmw/momw-post-processing-pack

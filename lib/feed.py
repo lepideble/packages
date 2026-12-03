@@ -1,129 +1,80 @@
-import xml.dom.minidom
+import collections
 
-class Interface:
-    def __init__(self, *content):
-        self.content = list(content)
+from .digest import compute_digest
+from .model import Command, Group, Implementation, Interface, ManifestDigest
+from .xml import dump, parse
 
-    def append(self, element):
-        self.content.append(element)
 
-    def to_xml(self, indent, encoding):
-        xmlns = 'http://zero-install.sourceforge.net/2004/injector/interface'
+def _find_group(groups: list[Group], implementation: Implementation, arch: None | str = None, commands: list[Command] = []) -> Group | None:
+    for group in groups:
+        group_arch = group.arch if group.arch is not None else arch
+        group_commands = [*commands, *group.command]
 
-        implementation = xml.dom.minidom.getDOMImplementation()
-        document = implementation.createDocument(xmlns, 'interface', None)
+        child_group = _find_group(group.group, implementation, group_arch, group_commands)
+        if child_group is not None:
+            return child_group
 
-        document.documentElement.setAttribute('xmlns', xmlns)
+        if group_arch == implementation.arch and group_commands == implementation.command:
+            return group
 
-        for element in self.content:
-            document.documentElement.appendChild(element.as_node(document))
+    return None
 
-        return document.documentElement.toprettyxml(indent=indent, encoding=encoding)
 
-class Archive:
-    def __init__(self, *, href: str, size: int, extract: str = None, type: str = None):
-        self.href = href
-        self.size = size
-        self.extract = extract
-        self.type = type
+def _list_implementations(element: Group | Interface) -> collections.abc.Iterable[Implementation]:
+    for group in element.group:
+        yield from _list_implementations(group)
+    for implementation in element.implementation:
+        yield implementation
 
-    def as_node(self, document):
-        node = document.createElement('archive')
-        node.setAttribute('href', self.href)
-        node.setAttribute('size', str(self.size))
-        if self.extract is not None:
-            node.setAttribute('extract', self.extract)
-        if self.type is not None:
-            node.setAttribute('type', self.type)
 
-        return node
+def _get_manifest_digest(implementation: Implementation) -> ManifestDigest:
+    if len(implementation.manifest_digest) == 1:
+        return implementation.manifest_digest[0]
+    if len(implementation.archive) == 1:
+        return compute_digest(implementation.archive[0])
+    raise Exception('No digest source found')
 
-class Command:
-    def __init__(self, *, name, path):
-        self.name = name
+
+class Feed:
+    path: str
+    interface: Interface
+
+    def __init__(self, path: str):
         self.path = path
+        self._read()
 
-    def as_node(self, document):
-        node = document.createElement('command')
-        node.setAttribute('name', self.name)
-        node.setAttribute('path', self.path)
+    def list_implementations(self):
+        return _list_implementations(self.interface)
 
-        return node
+    def add_implementation(self, implementation: Implementation):
+        group = _find_group(self.interface.group, implementation)
 
-class FeedFor:
-    def __init__(self, *, interface):
-        self.interface = interface
+        if group is None:
+            self.interface.group.append(group := Group(
+                arch=implementation.arch,
+                command=implementation.command,
+            ))
 
-    def as_node(self, document):
-        node = document.createElement('feed-for')
-        node.setAttribute('interface', self.interface)
+        # Recreate implementation without what is already in the group and complete missing fields
+        group.implementation.append(Implementation(
+            archive=implementation.archive,
+            file=implementation.file,
+            id=implementation.id,
+            manifest_digest=[_get_manifest_digest(implementation)],
+            released=implementation.released,
+            stability=implementation.stability,
+            version=implementation.version,
+        ))
 
-        return node
+        self._write()
 
-class Implementation:
-    def __init__(self, *content, id, released, stability: str = None, version):
-        self.content = content
-        self.id = id
-        self.released = released
-        self.stability = stability
-        self.version = version
+    def _read(self):
+        try:
+            with open(self.path, 'r') as file:
+                self.interface = parse(file)
+        except FileNotFoundError:
+            self.interface = Interface()
 
-    def as_node(self, document):
-        node = document.createElement('implementation')
-        node.setAttribute('id', self.id)
-        node.setAttribute('released', self.released)
-        if self.stability is not None:
-            node.setAttribute('stability', self.stability)
-        node.setAttribute('version', self.version)
-
-        for element in self.content:
-            node.appendChild(element.as_node(document))
-
-        return node
-
-class ManifestDigest:
-    def __init__(self, *, sha256new):
-        self.sha256new = sha256new
-
-    def as_node(self, document):
-        node = document.createElement('manifest-digest')
-        node.setAttribute('sha256new', self.sha256new)
-
-        return node
-
-class Group:
-    def __init__(self, *content, arch):
-        self.content = list(content)
-        self.arch = arch
-
-    def append(self, element):
-        self.content.append(element)
-
-    def as_node(self, document):
-        node = document.createElement('group')
-        node.setAttribute('arch', self.arch)
-
-        for element in self.content:
-            node.appendChild(element.as_node(document))
-
-        return node
-
-class Name:
-    def __init__(self, content):
-        self.content = content
-
-    def as_node(self, document):
-        node = document.createElement('name')
-        node.appendChild(document.createTextNode(self.content))
-
-        return node
-
-class Summary:
-    def __init__(self, content):
-        self.content = content
-
-    def as_node(self, document):
-        node = document.createElement('summary')
-        node.appendChild(document.createTextNode(self.content))
-
-        return node
+    def _write(self):
+        with open(self.path, 'w') as file:
+            file.write(dump(self.interface).read())

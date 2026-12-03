@@ -1,37 +1,34 @@
-import json
-from urllib import request
+import collections
 
-from lib import app, feed
+from lib.model import Archive, Command, Stability
+from lib.provider import github
+from lib.updater import Updater
 
-class TwoShipTwoHarkinian(app.App):
-    name = '2 Ship 2 Harkinian'
-    summary = 'port of the 2000 Nintendo 64 video game The Legend of Zelda: Majora\'s Mask'
 
-    def versions(self):
-        releases = json.loads(request.urlopen(request.Request('https://api.github.com/repos/HarbourMasters/2ship2harkinian/releases')).read())
+archs = (
+    ('Linux', 'x86_64', '-Linux.zip', '2ship.appimage'),
+    ('Windows', 'x86_64', '-Win64.zip', '2ship.exe'),
+)
 
-        return [{
-            'version': release['tag_name'],
-            'released': release['published_at'][0:10],
-            'files': {
-                'Linux-x86_64': next(asset['browser_download_url'] for asset in release['assets'] if asset['name'].endswith('-Linux.zip')),
-                'Windows-x86_64': next(asset['browser_download_url'] for asset in release['assets'] if asset['name'].endswith('-Win64.zip')),
-            },
-        } for release in releases]
 
-    @property
-    def archs(self):
-        yield 'Linux-x86_64'
-        yield 'Windows-x86_64'
+class TwoShipTwoHarkinianUpdater(Updater):
+    def get_implementations(self) -> collections.abc.Iterable[dict]:
+        for release in reversed(github.get_releases('2ship2harkinian/2ship2harkinian')):
+            for (os, machine, file_suffix, command_path) in archs:
+                asset = next(asset for asset in release['assets'] if asset['name'].endswith(file_suffix))
 
-    def commands(self, arch):
-        if arch == 'Linux-x86_64':
-            yield feed.Command(name='run', path='2ship.appimage')
-        if arch == 'Windows-x86_64':
-            yield feed.Command(name='run', path='2ship.exe')
+                yield {
+                    'archive': [Archive(href=asset['browser_download_url'], size=asset['size'])],
+                    'command': [Command(name='run', path=command_path)],
+                    'machine': machine,
+                    'os': os,
+                    'released': release['published_at'][0:10],
+                    'stability': Stability.TESTING if release['prerelease'] else Stability.STABLE,
+                    'version': release['tag_name'],
+                }
 
-    def archive(self, arch, version):
-        return version['files'][arch], None
 
-if __name__ == "__main__":
-    TwoShipTwoHarkinian().update()
+if __name__ == '__main__':
+    from lib.util import run
+
+    run(TwoShipTwoHarkinianUpdater, '2-ship-2-harkinian')

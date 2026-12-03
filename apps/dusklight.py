@@ -1,50 +1,42 @@
-from jvasseur.packaging.feed import Command
-from jvasseur.packaging.app.github import ArchiveGitHubApp, FileGitHubApp, GitHubApp
-from config import base_url
+import collections
 
-class Dusklight(GitHubApp):
-    uri = base_url + 'dusklight.xml'
-    repo = 'TwilitRealm/dusklight'
+from lib.digest import create_digest
+from lib.model import Archive, Command, File, Stability
+from lib.provider import github
+from lib.updater import Updater
 
-    def version(self, tag_name):
-        return tag_name.removeprefix('v').replace('rc.', 'rc')
 
-    def assets(self, assets):
-        for asset in assets:
-            if asset['name'].endswith('-linux-x86_64.AppImage'):
-                yield 'Linux-x86_64', asset
-            if asset['name'].endswith('-win32-x86_64.zip'):
-                yield 'Windows-x86_64', asset
+archs = (
+    ('Linux', 'x86_64', '-linux-x86_64.AppImage', 'Dusklight.AppImage', True),
+    ('Windows', 'x86_64', '-win32-x86_64.zip', 'dusklight.exe', False),
+)
 
-    def manifest_digest(self, data):
-        match data['arch']:
-            case 'Linux-x86_64':
-                return FileGitHubApp.manifest_digest(self, data)
-            case 'Windows-x86_64':
-                return ArchiveGitHubApp.manifest_digest(self, data)
 
-    def retrieval(self, data):
-        match data['arch']:
-            case 'Linux-x86_64':
-                return FileGitHubApp.retrieval(self, data)
-            case 'Windows-x86_64':
-                return ArchiveGitHubApp.retrieval(self, data)
+class DusklightUpdater(Updater):
+    def get_implementations(self) -> collections.abc.Iterable[dict]:
+        for release in reversed(github.get_releases('TwilitRealm/dusklight')):
+            version = release['tag_name'].removeprefix('v').replace('rc.', 'rc')
 
-    def commands(self, data):
-        match data['arch']:
-            case 'Linux-x86_64':
-                yield Command(name='run', path=self.file_name(data))
-            case 'Windows-x86_64':
-                yield Command(name='run', path='dusklight.exe')
+            for (os, machine, file_suffix, command_path, is_file) in archs:
+                asset = next((asset for asset in release['assets'] if asset['name'].endswith(file_suffix)), None)
 
-    def file_name(self, data):
-        return 'Dusklight.AppImage'
+                if asset is None:
+                    continue
 
-    def file_executable(self, data):
-        return True
+                yield {
+                    'archive': [Archive(href=asset['browser_download_url'], size=asset['size'])] if not is_file else [],
+                    'command': [Command(name='run', path=command_path)],
+                    'file': [File(dest=command_path, executable=True, href=asset['browser_download_url'], size=asset['size'])] if is_file else [],
+                    'machine': machine,
+                    'manifest_digest': [create_digest({command_path: {'type': 'file', 'executable': True, 'sha256': asset['digest'].removeprefix('sha256:'), 'mtime': 0, 'size': asset['size']}})] if is_file else [],
+                    'os': os,
+                    'released': release['published_at'][0:10],
+                    'stability': Stability.TESTING if release['prerelease'] else Stability.STABLE,
+                    'version': version,
+                }
 
-    def extract(self, data):
-        return None
 
 if __name__ == '__main__':
-    Dusklight().main()
+    from lib.util import run
+
+    run(DusklightUpdater, 'dusklight')
