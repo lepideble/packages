@@ -66,6 +66,10 @@
             <manifest-digest sha256new="DYLAQ5W6IBV4NH2P6ADX5AGMHBBUDB7LPKBOYXGI2DQMS6IXXO2A"/>
             <file href="https://github.com/HarbourMasters/Shipwright/releases/download/9.3.1/SoH-Dewey-Bravo.appimage" size="32113856" dest="soh.appimage" executable="true"/>
         </implementation>
+        <implementation version="9.3.2" released="2026-12-07" stability="stable" id="9.3.2-Linux-x86_64">
+            <manifest-digest sha256new="WIFG7JNNSA7O4IVEEQ46WATBASOPXLRO7W7WOHQZJNPTPGBESCHA"/>
+            <file href="https://github.com/HarbourMasters/Shipwright/releases/download/9.3.2/SoH-Dewey-Charlie.appimage" size="28043768" dest="soh.appimage" executable="true"/>
+        </implementation>
     </group>
     <group arch="Windows-x86_64">
         <command name="run" path="soh.exe"/>
@@ -128,6 +132,10 @@
         <implementation version="9.3.1" released="2026-10-18" stability="stable" id="9.3.1-Windows-x86_64">
             <manifest-digest sha256new="UPZ4VAUKHHGTMJY4FZ3G466TDGEG6BLN6T56BTIDCCDT4BOD2ODA"/>
             <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.3.1/SoH-Dewey-Bravo-Win64.zip" size="72980600"/>
+        </implementation>
+        <implementation version="9.3.2" released="2026-12-07" stability="stable" id="9.3.2-Windows-x86_64">
+            <manifest-digest sha256new="5C36MBGUZQQRSQGYYXG7U7Z7KZOTDZ5IIDR64G7TKLKRPYYPWWBA"/>
+            <archive href="https://github.com/HarbourMasters/Shipwright/releases/download/9.3.2/SoH-Dewey-Charlie-Win64.zip" size="72997223"/>
         </implementation>
     </group>
 </interface>
