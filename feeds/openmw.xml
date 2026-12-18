@@ -164,5 +164,9 @@
             <manifest-digest sha256new="UVAFDFGLYAEQXPTLJK7PXWNBPD7JYV7M72PDQNA5H3ZJV5K4BNIQ"/>
             <archive href="https://github.com/OpenMW/openmw/releases/download/openmw-52-rc2/OpenMW-0.52.0-RC2-Linux-x86_64.tar.xz" size="74476644"/>
         </implementation>
+        <implementation version="0.52.0-rc3" released="2026-12-15" stability="testing" id="0.52.0-rc3-Linux-x86_64">
+            <manifest-digest sha256new="3N3O5EHAJDPFH5DUSR5VNZGM4A6MJ4TC3XTFCSWOLYKNHO2U6EHA"/>
+            <archive href="https://github.com/OpenMW/openmw/releases/download/openmw-52-rc3/OpenMW-0.52.0-RC3-Linux-x86_64.tar.xz" size="74464484"/>
+        </implementation>
     </group>
 </interface>

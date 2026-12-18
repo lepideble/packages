@@ -22,10 +22,7 @@ def get_extract_from_archive_url(archive_url):
     if basename == 'openmw-0.49.0-Linux-64BitRC2.tar.gz':
         return 'openmw-0.49.0-Linux-64BitRC2-qt6'
 
-    if basename == 'OpenMW-0.52.0-RC1-Linux-x86_64.tar.xz':
-        return None
-
-    if basename == 'OpenMW-0.52.0-RC2-Linux-x86_64.tar.xz':
+    if re.fullmatch(r'OpenMW-0\.52\.0-RC(\d+)-Linux-x86_64\.tar\.xz', basename):
         return None
 
     return basename.removesuffix('.tar.gz')
