@@ -169,10 +169,14 @@
             <manifest-digest sha256new="3N3O5EHAJDPFH5DUSR5VNZGM4A6MJ4TC3XTFCSWOLYKNHO2U6EHA"/>
             <archive href="https://github.com/OpenMW/openmw/releases/download/openmw-52-rc3/OpenMW-0.52.0-RC3-Linux-x86_64.tar.xz" size="74464484"/>
         </implementation>
+        <implementation version="0.52.0-rc4" released="2026-12-19" stability="testing" id="0.52.0-rc4-Linux-x86_64">
+            <manifest-digest sha256new="3SOUZH5OTUJUZBQFRRYADKBUBF7GYQTC4GX26OJZ5FB2ETPUQXZQ"/>
+            <archive href="https://github.com/OpenMW/openmw/releases/download/openmw-52-rc4/OpenMW-0.52.0-RC4-Linux-x86_64.tar.xz" size="74466056"/>
+        </implementation>
     </group>
 </interface>
 <!-- Base64 Signature
-iHUEABYKAB0WIQR8bzmJU/G3eipmcNfgFP8eMvv3HgUCayVLEgAKCRDgFP8eMvv3Hj4PAQCehybG
-QQ2OsML0EUsH/WVGe0pIXr6lnbt60gXyv6Z3bAEAk7/i4iGbgy21ZShVLQldv98DNhtQshlNBBIH
-gGYJxQU=
+iHUEABYKAB0WIQR8bzmJU/G3eipmcNfgFP8eMvv3HgUCayf0ZQAKCRDgFP8eMvv3Hq19AQCQT8Yn
+SwKhRf4IyBru5DzPVKBtxFpPCiMOe4FbD1E/pAEAj/r0YrfOKkTYsPaCmHZjYOPcB993IqJBnbl7
+kPAI4gk=
 -->
